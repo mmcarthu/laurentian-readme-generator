@@ -1,0 +1,1677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bilingual (English/French) tool for creating plain-text README files for Laurentian University research datasets." />
+  <link rel="icon" href="data:," />
+  <title>Dataset README Generator | Laurentian Research Data Management</title>
+  <!--
+    Styles: compiled Tailwind CSS v3 (see README.md, "Maintaining the styles").
+    No external stylesheets, fonts, or scripts are loaded, so the page makes no
+    third-party requests.
+  -->
+  <style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica Neue,Arial,sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0}.bottom-5{bottom:1.25rem}.bottom-7{bottom:1.75rem}.left-0{left:0}.right-5{right:1.25rem}.top-0{top:0}.z-30{z-index:30}.z-40{z-index:40}.z-50{z-index:50}.col-span-2{grid-column:span 2/span 2}.mx-auto{margin-left:auto;margin-right:auto}.mb-0\.5{margin-bottom:.125rem}.mb-1{margin-bottom:.25rem}.mb-1\.5{margin-bottom:.375rem}.mb-3{margin-bottom:.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.ml-1{margin-left:.25rem}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-2{margin-top:.5rem}.mt-3{margin-top:.75rem}.mt-6{margin-top:1.5rem}.mt-auto{margin-top:auto}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.contents{display:contents}.hidden{display:none}.h-10{height:2.5rem}.h-2{height:.5rem}.h-2\.5{height:.625rem}.h-3\.5{height:.875rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.max-h-\[65vh\]{max-height:65vh}.min-h-screen{min-height:100vh}.w-10{width:2.5rem}.w-2\.5{width:.625rem}.w-3\.5{width:.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-72{width:18rem}.w-full{width:100%}.w-max{width:-moz-max-content;width:max-content}.min-w-0{min-width:0}.min-w-full{min-width:100%}.max-w-7xl{max-width:80rem}.max-w-md{max-width:28rem}.max-w-sm{max-width:24rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.list-disc{list-style-type:disc}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-x-4{-moz-column-gap:1rem;column-gap:1rem}.gap-y-6{row-gap:1.5rem}.space-y-1>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.25rem*var(--tw-space-y-reverse))}.space-y-1\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.375rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.375rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.space-y-6>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem*var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.whitespace-pre{white-space:pre}.rounded{border-radius:.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-md{border-radius:.375rem}.rounded-xl{border-radius:.75rem}.rounded-t-2xl{border-top-left-radius:1rem;border-top-right-radius:1rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138/var(--tw-border-opacity,1))}.border-brand-100{--tw-border-opacity:1;border-color:rgb(219 234 254/var(--tw-border-opacity,1))}.border-brand-200{--tw-border-opacity:1;border-color:rgb(191 219 254/var(--tw-border-opacity,1))}.border-brand-700{--tw-border-opacity:1;border-color:rgb(0 56 118/var(--tw-border-opacity,1))}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249/var(--tw-border-opacity,1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240/var(--tw-border-opacity,1))}.border-slate-200\/80{border-color:rgba(226,232,240,.8)}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225/var(--tw-border-opacity,1))}.border-slate-700{--tw-border-opacity:1;border-color:rgb(51 65 85/var(--tw-border-opacity,1))}.border-slate-800{--tw-border-opacity:1;border-color:rgb(30 41 59/var(--tw-border-opacity,1))}.border-transparent{border-color:transparent}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235/var(--tw-bg-opacity,1))}.bg-brand-100{--tw-bg-opacity:1;background-color:rgb(219 234 254/var(--tw-bg-opacity,1))}.bg-brand-50{--tw-bg-opacity:1;background-color:rgb(239 246 255/var(--tw-bg-opacity,1))}.bg-brand-50\/70{background-color:rgba(239,246,255,.7)}.bg-brand-700{--tw-bg-opacity:1;background-color:rgb(0 56 118/var(--tw-bg-opacity,1))}.bg-emerald-400{--tw-bg-opacity:1;background-color:rgb(52 211 153/var(--tw-bg-opacity,1))}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105/var(--tw-bg-opacity,1))}.bg-red-600{--tw-bg-opacity:1;background-color:rgb(220 38 38/var(--tw-bg-opacity,1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249/var(--tw-bg-opacity,1))}.bg-slate-200{--tw-bg-opacity:1;background-color:rgb(226 232 240/var(--tw-bg-opacity,1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.bg-slate-50\/70{background-color:rgba(248,250,252,.7)}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59/var(--tw-bg-opacity,1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42/var(--tw-bg-opacity,1))}.bg-slate-900\/50{background-color:rgba(15,23,42,.5)}.bg-slate-950{--tw-bg-opacity:1;background-color:rgb(2 6 23/var(--tw-bg-opacity,1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-white\/80{background-color:hsla(0,0%,100%,.8)}.p-0\.5{padding:.125rem}.p-1\.5{padding:.375rem}.p-2{padding:.5rem}.p-2\.5{padding:.625rem}.p-3{padding:.75rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-1{padding-left:.25rem;padding-right:.25rem}.px-1\.5{padding-left:.375rem;padding-right:.375rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-3\.5{padding-top:.875rem;padding-bottom:.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.pb-2{padding-bottom:.5rem}.pb-4{padding-bottom:1rem}.pl-4{padding-left:1rem}.pt-2{padding-top:.5rem}.pt-3{padding-top:.75rem}.pt-5{padding-top:1.25rem}.text-left{text-align:left}.align-middle{vertical-align:middle}.font-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace}.font-sans{font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica Neue,Arial,sans-serif}.text-\[11px\]{font-size:11px}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-.025em}.tracking-wide{letter-spacing:.025em}.tracking-wider{letter-spacing:.05em}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77/var(--tw-text-opacity,1))}.text-amber-700{--tw-text-opacity:1;color:rgb(180 83 9/var(--tw-text-opacity,1))}.text-amber-900{--tw-text-opacity:1;color:rgb(120 53 15/var(--tw-text-opacity,1))}.text-brand-700{--tw-text-opacity:1;color:rgb(0 56 118/var(--tw-text-opacity,1))}.text-brand-800{--tw-text-opacity:1;color:rgb(0 42 92/var(--tw-text-opacity,1))}.text-brand-900{--tw-text-opacity:1;color:rgb(0 29 66/var(--tw-text-opacity,1))}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153/var(--tw-text-opacity,1))}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105/var(--tw-text-opacity,1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87/var(--tw-text-opacity,1))}.text-emerald-800{--tw-text-opacity:1;color:rgb(6 95 70/var(--tw-text-opacity,1))}.text-red-600{--tw-text-opacity:1;color:rgb(220 38 38/var(--tw-text-opacity,1))}.text-red-700{--tw-text-opacity:1;color:rgb(185 28 28/var(--tw-text-opacity,1))}.text-slate-100{--tw-text-opacity:1;color:rgb(241 245 249/var(--tw-text-opacity,1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240/var(--tw-text-opacity,1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225/var(--tw-text-opacity,1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184/var(--tw-text-opacity,1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139/var(--tw-text-opacity,1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105/var(--tw-text-opacity,1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85/var(--tw-text-opacity,1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59/var(--tw-text-opacity,1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.underline{text-decoration-line:underline}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.placeholder-slate-400::-moz-placeholder{--tw-placeholder-opacity:1;color:rgb(148 163 184/var(--tw-placeholder-opacity,1))}.placeholder-slate-400::placeholder{--tw-placeholder-opacity:1;color:rgb(148 163 184/var(--tw-placeholder-opacity,1))}.shadow-lg{--tw-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color),0 4px 6px -4px var(--tw-shadow-color)}.shadow-lg,.shadow-sm{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgba(0,0,0,.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgba(0,0,0,.1),0 8px 10px -6px rgba(0,0,0,.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color),0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.outline-none{outline:2px solid transparent;outline-offset:2px}.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.duration-300{transition-duration:.3s}.hover\:bg-brand-100:hover{--tw-bg-opacity:1;background-color:rgb(219 234 254/var(--tw-bg-opacity,1))}.hover\:bg-brand-600:hover{--tw-bg-opacity:1;background-color:rgb(0 76 151/var(--tw-bg-opacity,1))}.hover\:bg-brand-800:hover{--tw-bg-opacity:1;background-color:rgb(0 42 92/var(--tw-bg-opacity,1))}.hover\:bg-red-100\/70:hover{background-color:hsla(0,93%,94%,.7)}.hover\:bg-red-50:hover{--tw-bg-opacity:1;background-color:rgb(254 242 242/var(--tw-bg-opacity,1))}.hover\:bg-red-700:hover{--tw-bg-opacity:1;background-color:rgb(185 28 28/var(--tw-bg-opacity,1))}.hover\:bg-slate-200:hover{--tw-bg-opacity:1;background-color:rgb(226 232 240/var(--tw-bg-opacity,1))}.hover\:bg-slate-200\/70:hover{background-color:rgba(226,232,240,.7)}.hover\:bg-slate-50:hover{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.hover\:bg-slate-700:hover{--tw-bg-opacity:1;background-color:rgb(51 65 85/var(--tw-bg-opacity,1))}.hover\:bg-white\/80:hover{background-color:hsla(0,0%,100%,.8)}.hover\:text-brand-700:hover{--tw-text-opacity:1;color:rgb(0 56 118/var(--tw-text-opacity,1))}.hover\:text-slate-700:hover{--tw-text-opacity:1;color:rgb(51 65 85/var(--tw-text-opacity,1))}.hover\:text-slate-800:hover{--tw-text-opacity:1;color:rgb(30 41 59/var(--tw-text-opacity,1))}.hover\:text-slate-900:hover{--tw-text-opacity:1;color:rgb(15 23 42/var(--tw-text-opacity,1))}.hover\:underline:hover{text-decoration-line:underline}.focus\:not-sr-only:focus{position:static;width:auto;height:auto;padding:0;margin:0;overflow:visible;clip:auto;white-space:normal}.focus\:fixed:focus{position:fixed}.focus\:left-2:focus{left:.5rem}.focus\:top-2:focus{top:.5rem}.focus\:z-50:focus{z-index:50}.focus\:rounded-lg:focus{border-radius:.5rem}.focus\:border-brand-700:focus{--tw-border-opacity:1;border-color:rgb(0 56 118/var(--tw-border-opacity,1))}.focus\:bg-white:focus{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.focus\:px-3:focus{padding-left:.75rem;padding-right:.75rem}.focus\:py-2:focus{padding-top:.5rem;padding-bottom:.5rem}.focus\:text-brand-700:focus{--tw-text-opacity:1;color:rgb(0 56 118/var(--tw-text-opacity,1))}.focus\:shadow:focus{--tw-shadow:0 1px 3px 0 rgba(0,0,0,.1),0 1px 2px -1px rgba(0,0,0,.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color),0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.focus\:ring-brand-700:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(0 56 118/var(--tw-ring-opacity,1))}.focus\:ring-brand-700\/20:focus{--tw-ring-color:rgba(0,56,118,.2)}.focus\:ring-brand-700\/40:focus{--tw-ring-color:rgba(0,56,118,.4)}.focus\:ring-gold-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(234 179 8/var(--tw-ring-opacity,1))}.disabled\:pointer-events-none:disabled{pointer-events:none}.disabled\:opacity-30:disabled{opacity:.3}.disabled\:opacity-40:disabled{opacity:.4}@media (min-width:640px){.sm\:col-span-1{grid-column:span 1/span 1}.sm\:col-span-2{grid-column:span 2/span 2}.sm\:col-span-3{grid-column:span 3/span 3}.sm\:inline{display:inline}.sm\:inline-flex{display:inline-flex}.sm\:hidden{display:none}.sm\:w-auto{width:auto}.sm\:flex-initial{flex:0 1 auto}.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.sm\:grid-cols-5{grid-template-columns:repeat(5,minmax(0,1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:p-3{padding:.75rem}.sm\:p-7{padding:1.75rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:pt-5{padding-top:1.25rem}.sm\:text-sm{font-size:.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width:1024px){.lg\:sticky{position:sticky}.lg\:top-20{top:5rem}.lg\:col-span-5{grid-column:span 5/span 5}.lg\:col-span-7{grid-column:span 7/span 7}.lg\:max-h-\[calc\(100vh-11\.5rem\)\]{max-height:calc(100vh - 11.5rem)}.lg\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}.lg\:px-8{padding-left:2rem;padding-right:2rem}}</style>
+  <style>
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: #f1f5f9; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+    .tooltip-popover { transition: opacity 0.15s ease, transform 0.15s ease; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased min-h-screen flex flex-col">
+
+  <a href="#readme-form" id="ui-skip-link" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:px-3 focus:py-2 focus:bg-white focus:text-brand-700 focus:rounded-lg focus:shadow">Skip to form</a>
+
+  <!-- Header -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-30 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-col items-start gap-3">
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-10 h-10 rounded-lg bg-brand-700 text-white flex items-center justify-center shadow-sm shrink-0" aria-hidden="true">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" /></svg>
+        </div>
+        <div class="min-w-0">
+          <div class="flex items-center gap-2">
+            <h1 id="ui-header-title" class="text-lg sm:text-xl font-bold text-slate-900 tracking-tight leading-tight">Dataset README Generator</h1>
+            <span id="ui-header-badge" class="hidden sm:inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium bg-brand-50 text-brand-700 border border-brand-100">Laurentian RDM</span>
+          </div>
+          <p id="ui-header-subtitle" class="text-xs text-slate-500">Create standardized plain-text documentation for Laurentian University research datasets</p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2">
+        <div class="inline-flex items-center rounded-lg bg-slate-100 p-0.5 border border-slate-300" role="group" aria-label="Language / Langue">
+          <button type="button" id="btn-lang-en" lang="en" aria-pressed="true" class="lang-btn px-2.5 py-1.5 text-xs font-bold rounded-md transition cursor-pointer">EN</button>
+          <button type="button" id="btn-lang-fr" lang="fr" aria-pressed="false" class="lang-btn px-2.5 py-1.5 text-xs font-bold rounded-md transition cursor-pointer">FR</button>
+        </div>
+        <button type="button" id="btn-open-draft" class="inline-flex items-center gap-1.5 px-3 py-2 text-xs sm:text-sm font-medium text-slate-700 bg-slate-100 hover:bg-slate-200 rounded-lg border border-slate-300 transition cursor-pointer">
+          <svg class="w-4 h-4 text-brand-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 19a2 2 0 01-2-2V7a2 2 0 012-2h4l2 2h4a2 2 0 012 2v1M5 19h14a2 2 0 002-2v-5a2 2 0 00-2-2H9a2 2 0 00-2 2v5a2 2 0 01-2 2z" /></svg>
+          <span id="ui-btn-open-draft">Open Draft</span>
+        </button>
+        <input type="file" id="draft-file-input" accept=".txt,text/plain,.json,application/json" class="hidden" aria-hidden="true" tabindex="-1" />
+        <button type="button" id="btn-reset-form" class="inline-flex items-center gap-1.5 px-3 py-2 text-xs sm:text-sm font-medium text-red-700 bg-white hover:bg-red-50 rounded-lg border border-slate-300 transition cursor-pointer">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" /></svg>
+          <span id="ui-btn-reset">Reset</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Toast -->
+  <div id="toast-banner" role="status" aria-live="polite" class="fixed bottom-5 right-5 z-50 hidden">
+    <div class="bg-slate-900 text-white px-4 py-3 rounded-xl shadow-lg flex items-center gap-3 text-sm font-medium border border-slate-700 max-w-sm">
+      <svg class="w-5 h-5 text-emerald-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+      <span id="toast-message"></span>
+    </div>
+  </div>
+
+  <!-- Reset confirmation dialog -->
+  <div id="reset-modal" class="fixed inset-0 z-50 hidden bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-body">
+    <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-xl border border-slate-200">
+      <h2 id="modal-title" class="text-lg font-bold text-slate-900">Reset all form fields?</h2>
+      <p id="modal-body" class="mt-2 text-sm text-slate-600"></p>
+      <div class="mt-6 flex justify-end gap-3">
+        <button type="button" id="modal-cancel" class="px-4 py-2 text-sm font-medium text-slate-700 bg-slate-100 hover:bg-slate-200 rounded-lg cursor-pointer">Cancel</button>
+        <button type="button" id="modal-confirm" class="px-4 py-2 text-sm font-medium text-white bg-red-600 hover:bg-red-700 rounded-lg cursor-pointer">Yes, Clear All</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6">
+    <noscript>
+      <p class="mb-4 p-4 rounded-xl bg-amber-50 border border-amber-200 text-sm text-amber-900">This tool requires JavaScript. / Cet outil nécessite JavaScript.</p>
+    </noscript>
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+      <!-- Form -->
+      <section id="form-section" class="lg:col-span-7 bg-white rounded-2xl border border-slate-200 shadow-sm" aria-labelledby="ui-form-label">
+        <h2 id="ui-form-label" class="sr-only">README metadata form</h2>
+        <nav id="ui-wizard-nav" aria-label="Wizard progress" class="border-b border-slate-200 bg-slate-50/70 rounded-t-2xl p-2 sm:p-3">
+          <ol class="grid grid-cols-2 sm:grid-cols-5 gap-2" id="step-tabs"></ol>
+        </nav>
+
+        <form id="readme-form" class="p-5 sm:p-7 space-y-6" novalidate>
+          <div id="step-panels"></div>
+
+          <div class="pt-5 border-t border-slate-200 flex items-center justify-between gap-3">
+            <button type="button" id="btn-prev-step" class="inline-flex items-center gap-1.5 px-4 py-2.5 text-sm font-medium text-slate-700 bg-white hover:bg-slate-50 disabled:opacity-40 disabled:pointer-events-none border border-slate-300 rounded-xl transition cursor-pointer">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" /></svg>
+              <span id="ui-btn-prev">Previous</span>
+            </button>
+            <span id="step-indicator-text" class="text-xs font-medium text-slate-500" aria-live="polite"></span>
+            <button type="button" id="btn-next-step" class="inline-flex items-center gap-1.5 px-5 py-2.5 text-sm font-semibold text-white bg-brand-700 hover:bg-brand-800 rounded-xl shadow-sm transition cursor-pointer">
+              <span id="ui-btn-next">Next Step</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" /></svg>
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <!-- Live preview -->
+      <aside class="lg:col-span-5 lg:sticky lg:top-20 space-y-3" aria-labelledby="ui-preview-title">
+        <div class="bg-slate-900 text-slate-100 rounded-2xl shadow-lg border border-slate-800 overflow-hidden flex flex-col">
+          <div class="px-4 py-3 bg-slate-950 border-b border-slate-800 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded-full bg-emerald-400" aria-hidden="true"></span>
+              <h2 id="ui-preview-title" class="font-mono text-xs font-semibold text-slate-200 tracking-wide">README.txt</h2>
+              <span id="ui-preview-live" class="text-[11px] text-slate-400 hidden sm:inline">• Live Preview</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <button type="button" id="btn-copy-preview" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-slate-200 bg-slate-800 hover:bg-slate-700 border border-slate-700 rounded-lg transition cursor-pointer">
+                <svg class="w-3.5 h-3.5 text-slate-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" /></svg>
+                <span id="copy-btn-label">Copy to Clipboard</span>
+              </button>
+              <button type="button" id="btn-download-preview" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-white bg-brand-700 hover:bg-brand-600 rounded-lg transition cursor-pointer">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" /></svg>
+                <span id="ui-btn-download-preview">Download</span>
+              </button>
+            </div>
+          </div>
+          <div class="p-4 bg-slate-900 overflow-x-auto max-h-[65vh] lg:max-h-[calc(100vh-11.5rem)] overflow-y-auto">
+            <pre id="readme-preview-output" tabindex="0" class="font-mono text-[11px] leading-relaxed text-slate-200 whitespace-pre w-max min-w-full focus:outline-none focus:ring-2 focus:ring-gold-500 rounded"></pre>
+          </div>
+          <div class="px-4 py-2 bg-slate-950 border-t border-slate-800 flex items-center justify-between text-[11px] text-slate-400 font-mono">
+            <span id="ui-preview-encoding">UTF-8 Plain Text</span>
+            <span id="preview-stats"></span>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="border-t border-slate-200 bg-white mt-auto">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 space-y-1.5 text-xs text-slate-500">
+      <p id="ui-footer-privacy"></p>
+      <p id="ui-footer-attribution"></p>
+    </div>
+  </footer>
+
+  <script>
+  (function () {
+    'use strict';
+
+    /* =====================================================================
+       CONSTANTS
+       ===================================================================== */
+    const DRAFT_SCHEMA = 'lu-readme-generator/draft';
+    const DRAFT_SCHEMA_VERSION = 1;
+    const INST_NAME_EN = 'Laurentian University';
+    const INST_NAME_FR = 'Université Laurentienne';
+    const DEFAULT_ROR = 'https://ror.org/03rcwtr18';
+    const DEFAULT_ADDRESS = '935 Ramsey Lake Rd, Sudbury ON, P3E 2C6';
+    const DEFAULT_REPOSITORY = 'Borealis';
+    const TOTAL_STEPS = 5;
+
+    const LINKS = {
+      tool: 'https://mmcarthu.github.io/laurentian-readme-generator/',
+      en: {
+        rdmGuide: 'https://biblio.laurentian.ca/guides/research-data-management-rdm',
+        deposit: 'https://biblio.laurentian.ca/guides/data-deposit',
+        email: 'rdm@laurentian.ca'
+      },
+      fr: {
+        rdmGuide: 'https://biblio.laurentienne.ca/guides/gestion-des-donnees-de-recherche-gdr',
+        deposit: 'https://biblio.laurentian.ca/guides/data-deposit',
+        email: 'gdr@laurentienne.ca'
+      },
+      borealis: 'https://borealisdata.ca/dataverse/laurentian',
+      mcmaster: 'https://rdm.mcmaster.ca/readme',
+      cornell: 'https://data.research.cornell.edu/data-management/sharing/readme/',
+      ccby: 'https://creativecommons.org/licenses/by/4.0/',
+      repo: 'https://github.com/mmcarthu/laurentian-readme-generator'
+    };
+
+    const LICENSE_CODES = ['cc-by-4.0', 'cc0-1.0', 'cc-by-nc-4.0', 'ogl-canada-2.0', 'restricted', 'custom'];
+
+    /* =====================================================================
+       BILINGUAL DICTIONARY
+       ===================================================================== */
+    const I18N = {
+      en: {
+        pageTitle: 'Dataset README Generator | Laurentian Research Data Management',
+        skipLink: 'Skip to form',
+        formLabel: 'README metadata form',
+        wizardNav: 'Wizard progress',
+        headerTitle: 'Dataset README Generator',
+        headerBadge: 'Laurentian RDM',
+        headerSubtitle: 'Create standardized plain-text documentation for Laurentian University research datasets',
+        btnOpenDraft: 'Open Draft',
+        btnReset: 'Reset',
+        modalTitle: 'Reset all form fields?',
+        modalBody: 'This will clear everything you have entered. Save a draft file first if you may need it again. This action cannot be undone.',
+        modalCancel: 'Cancel',
+        modalConfirm: 'Yes, Clear All',
+        requiredSr: '(required)',
+        optional: 'optional',
+        steps: [
+          { title: 'General Info', sub: 'Title, Authors, Dates', heading: '1. General Information', desc: 'Core descriptive metadata identifying the dataset, its creators, and the context of collection.' },
+          { title: 'Sharing & Access', sub: 'Licence, Ethics, Citation', heading: '2. Sharing & Access Information', desc: 'Terms of reuse, sensitive-data and governance considerations, attribution, and related outputs.' },
+          { title: 'Data & Files', sub: 'Inventory, Versions', heading: '3. Data & File Overview', desc: 'Every file in the deposit, how files are organized and related, and how they have changed over time.' },
+          { title: 'Methods & Variables', sub: 'Collection, Processing, Codes', heading: '4. Methods & Variables', desc: 'How the data were collected, processed, and checked, and what each variable means. These sections matter most for reuse.' },
+          { title: 'Review & Export', sub: 'Check & Download', heading: '5. Review & Export README.txt', desc: 'Check completeness, choose formatting options, then copy or download your plain-text README.' }
+        ],
+        stepIndicator: (cur, total) => `Step ${cur} of ${total}`,
+        btnPrev: 'Previous',
+        btnNext: 'Next Step',
+        fields: {
+          datasetTitle: { lbl: 'Dataset Title', help: 'Use a descriptive title that matches your repository deposit (avoid generic names such as "Data_Final").', ph: 'e.g., Longitudinal Survey of Boreal Lake Water Quality in the Sudbury Basin (2022–2025)' },
+          datasetVersion: { lbl: 'Dataset Version', help: 'Version number of this release.', ph: 'e.g., 1.0' },
+          dataLanguage: { lbl: 'Language(s) of the Data', help: 'Language of text, responses, or documentation in the files.', ph: 'e.g., English; French' },
+          briefOverview: { lbl: 'Brief Overview / Abstract', help: 'Summarize the purpose, nature, and scope of the dataset in 2–3 sentences.', ph: 'e.g., This dataset contains bi-weekly surface water chemistry measurements collected across 18 boreal lake sites...' },
+          keywords: { lbl: 'Keywords', help: 'Separate terms with semicolons; prefer controlled vocabularies used in your discipline.', ph: 'e.g., water quality; boreal lakes; trace metals; ecosystem recovery' },
+          contributors: { lbl: 'Other Contributors & CRediT Roles', help: 'List research assistants, technicians, analysts, and others involved in collection, processing, analysis, or submission, with their contributions.', ph: 'e.g., Jordan Lee (Data Curation, Validation); Priya Patel (Investigation)',
+            tip: '<strong class="block text-amber-300 mb-1">CRediT taxonomy</strong>The Contributor Roles Taxonomy defines 14 standard roles, such as <em>Data Curation</em>, <em>Investigation</em>, <em>Methodology</em>, <em>Software</em>, and <em>Validation</em>.' },
+          collectionDates: { lbl: 'Date(s) of Data Collection', help: 'ISO 8601: <code class="bg-slate-100 px-1 rounded">YYYY-MM-DD</code>; for a range, <code class="bg-slate-100 px-1 rounded">YYYY-MM-DD/YYYY-MM-DD</code>', ph: 'e.g., 2023-05-01/2025-10-31' },
+          geoLocation: { lbl: 'Geographic Location(s)', help: 'City, province/state, country, or coordinates', ph: 'e.g., Greater Sudbury, Ontario, Canada (46.4667° N, 80.9667° W)' },
+          fundingInfo: { lbl: 'Funding / Grant Information', help: 'Funder name(s) and award numbers', ph: 'e.g., NSERC Discovery Grant [award number]' },
+          ethicsApproval: { lbl: 'Research Ethics Board (REB) Approval', help: 'Board name and file/protocol number (or N/A)', ph: 'e.g., Laurentian University REB, file no. [number] (or N/A)',
+            tip: '<strong class="block text-amber-300 mb-1">Research ethics (REB / CÉR)</strong>Include the board name (e.g., Laurentian University Research Ethics Board) and the file or protocol number, or enter N/A if not applicable.' },
+          licenseSelect: { lbl: 'Licence / Access Restrictions', help: 'Select the licence under which this dataset is distributed.',
+            tip: '<strong class="block text-amber-300 mb-1">Choosing a data licence</strong><ul class="list-disc pl-4 space-y-1"><li><strong>CC BY 4.0:</strong> reuse for any purpose with attribution.</li><li><strong>CC0 1.0:</strong> public domain dedication; attribution is a scholarly norm but not a legal requirement.</li><li><strong>Restricted access:</strong> may be appropriate when participant privacy, consent terms, contracts, or community data-governance agreements limit sharing. Restricted files can still have openly described metadata.</li></ul>' },
+          customLicenseText: { lbl: 'Specify Custom Licence or Access Conditions', ph: 'Describe how to request access, embargo end dates, or the custom terms...' },
+          sensitiveData: { lbl: 'De-identification & Sensitive Information', help: 'Describe direct and indirect identifiers removed or altered, and any remaining disclosure risk.', ph: 'e.g., Names and postal codes removed; ages grouped into 10-year bands; open-text responses reviewed for identifying details.' },
+          consentReuse: { lbl: 'Consent & Conditions of Reuse', help: 'Summarize what participants consented to regarding sharing, and any conditions on secondary use.', ph: 'e.g., Participants consented to sharing of de-identified data for non-commercial health research.' },
+          indigenousGovernance: { lbl: 'Indigenous Data Governance', help: 'Note community agreements, data-sharing protocols, or governance principles that apply, and who makes access decisions.', ph: 'e.g., Access decisions are made by the [community / organization] data governance committee under a research agreement dated YYYY-MM-DD.',
+            tip: '<strong class="block text-amber-300 mb-1">Indigenous data governance</strong>Where data concern First Nations, Inuit, or Métis communities, governance terms are set by agreement with those communities. Frameworks include the First Nations principles of OCAP® (ownership, control, access, and possession) and the CARE Principles for Indigenous Data Governance.' },
+          pubYear: { lbl: 'Publication Year', help: 'Year the dataset is (or will be) published.', ph: 'e.g., 2026' },
+          repository: { lbl: 'Repository / Publisher', help: 'Where the dataset is deposited.', ph: 'e.g., Borealis' },
+          doi: { lbl: 'DOI', help: 'Reserve a DOI in Borealis before finalizing, or leave blank for now.', ph: 'e.g., 10.5683/SP3/XXXXXX' },
+          recommendedCitation: { lbl: 'Recommended Citation', help: 'Once the DOI is reserved, compare this with the citation Borealis displays and use the repository version if they differ.', ph: 'e.g., Lin-Chakraborty, M., & O’Connor, L. (2026). Longitudinal Survey of Boreal Lake Water Quality (Version 1.0) [Data set]. Borealis. https://doi.org/10.5683/SP3/XXXXXX' },
+          relatedLinks: { lbl: 'Related Publications, Code, and Other Locations of the Data', help: 'DOIs or persistent URLs for related articles, analysis code, protocols, or other copies of the data.', ph: 'e.g.,\n- Related article: https://doi.org/10.XXXX/XXXXX\n- Analysis scripts: https://doi.org/10.XXXX/XXXXX' },
+          folderStructure: { lbl: 'File Naming, Folder Structure & File Relationships', help: 'Explain the directory hierarchy, how filenames encode dates, sites, or versions, and how files relate to one another.', ph: 'e.g., Files follow [SiteID]_[YYYYMMDD]_[DataType].csv. Raw exports are in /raw_data/; cleaned tables derived from them are in /processed_data/.' },
+          versionHistory: { lbl: 'Version History & Updates', help: 'Dates and nature of changes since the first release, if any.', ph: 'e.g., v1.1 (2026-03-02): corrected calcium units in file 1.' },
+          relatedDataNotIncluded: { lbl: 'Related Data Not Included', help: 'Data collected but not shared in this deposit, why, and where they are held, if applicable.', ph: 'e.g., Raw interview audio is not shared under the terms of the REB approval.' },
+          softwareRequired: { lbl: 'Software Needed to Open or Use the Files', help: 'Software, languages, or packages (with versions) needed to open or run the files.', ph: 'e.g., CSV files open in any spreadsheet editor; scripts require R (>= 4.3) with tidyverse' },
+          collectionMethods: { lbl: 'Data Collection Methods', help: 'How the data were collected or generated. Cite or link protocols and the publication describing the study design.', ph: 'e.g., Surface water was sampled bi-weekly (May–October) at 0.5 m depth following the protocol in [citation]...' },
+          processingMethods: { lbl: 'Data Processing Methods', help: 'How raw data were cleaned, transformed, or derived into the files provided.', ph: 'e.g., Sensor exports were merged by site and date; values outside instrument range were flagged; units were standardized to µg/L.' },
+          instruments: { lbl: 'Instruments, Software & Versions Used', help: 'Instruments, models, and software (with version numbers) needed to understand how the data were produced.', ph: 'e.g., YSI EXO2 sonde; Agilent 7900 ICP-MS; R 4.3.2' },
+          standards: { lbl: 'Standards & Calibration', help: 'Reference standards, calibration procedures, or community standards followed, if applicable.', ph: 'e.g., Sondes calibrated before each field day using certified pH 4, 7, and 10 buffers.' },
+          qaProcedures: { lbl: 'Quality Assurance Procedures', help: 'Checks performed on the data (duplicates, blanks, range checks, double entry, inter-coder agreement, etc.).', ph: 'e.g., 10% field duplicates and blanks; automated range checks; manual review of outliers.' },
+          qualityCodes: { lbl: 'Codes for Questionable or Outlier Data', help: 'Flags used to mark low-quality, questionable, or outlier values.', ph: 'e.g., Q = questionable (failed range check); E = estimated value' },
+          missingDataCodes: { lbl: 'Missing Data Codes & Abbreviations', help: 'Define values used for missing observations, and spell out any abbreviations or specialized formats.', ph: 'e.g., NA = not collected; -999 = sensor malfunction; BDL = below detection limit' }
+        },
+        authors: {
+          heading: 'Authors / Principal Investigators',
+          help: 'List authors in the order they should appear in the citation. If possible, also name a second person who can answer questions about the data (e.g., a supervisor or data steward), in case a researcher moves or retires.',
+          add: 'Add Author',
+          card: 'Author',
+          name: 'Full Name', phName: 'e.g., Maya Lin-Chakraborty',
+          role: 'Role', phRole: 'e.g., Principal Investigator',
+          inst: 'Institution / Affiliation', phInst: 'e.g., Laurentian University',
+          email: 'Email Address', phEmail: 'e.g., researcher@laurentian.ca',
+          orcid: 'ORCID iD',
+          tipOrcid: '<strong class="text-amber-300 block mb-0.5">ORCID iD</strong>A persistent 16-character researcher identifier (e.g., <code class="text-slate-300">0000-0002-1825-0097</code>, the ORCID test record for the fictional Josiah Carberry).',
+          orcidInvalid: 'This does not look like a valid ORCID iD (format 0000-0000-0000-000X, with a valid check digit).',
+          orcidValid: 'Valid ORCID iD format.',
+          ror: 'Institution ROR ID',
+          tipRor: '<strong class="text-amber-300 block mb-0.5">Research Organization Registry (ROR)</strong>A persistent identifier for research institutions (e.g., <code class="text-slate-300">https://ror.org/03rcwtr18</code> for Laurentian University).',
+          address: 'Institutional Address', phAddress: 'e.g., 935 Ramsey Lake Rd, Sudbury ON, P3E 2C6',
+          moveUp: (n) => `Move author ${n} up`, moveDown: (n) => `Move author ${n} down`, remove: (n) => `Remove author ${n}`,
+          defaultRole1: 'Principal Investigator', defaultRole2: 'Co-Investigator / Data Contact', defaultRoleExtra: 'Co-Author'
+        },
+        files: {
+          heading: 'File Inventory',
+          help: 'List each data file, codebook, script, or folder included in the dataset package.',
+          add: 'Add File', card: 'File',
+          filename: 'Filename', phFilename: 'e.g., watershed_survey_2025.csv',
+          format: 'Format', phFormat: 'e.g., CSV, NetCDF, PDF',
+          description: 'Brief Description', phDescription: 'Summary of variables or contents',
+          dimensions: 'Rows / Variables', phDimensions: 'e.g., 1,200 rows x 14 columns',
+          created: 'Date Created', phCreated: 'YYYY-MM-DD',
+          remove: (n) => `Remove file ${n}`
+        },
+        variables: {
+          heading: 'Variable Definitions',
+          help: 'Define each variable (column) in tabular files: full name, definition, units, and allowed values. For large datasets, you may instead point to a codebook or data dictionary file listed in the inventory.',
+          add: 'Add Variable', card: 'Variable',
+          file: 'File', phFile: 'e.g., watershed_survey_2025.csv',
+          name: 'Variable Name', phName: 'e.g., doc_mgl',
+          definition: 'Full Name / Definition', phDefinition: 'e.g., Dissolved organic carbon concentration',
+          units: 'Units', phUnits: 'e.g., mg/L',
+          values: 'Allowed Values / Codes', phValues: 'e.g., 0–50; NA = not collected',
+          remove: (n) => `Remove variable ${n}`
+        },
+        headings: {
+          sensitive: 'Sensitive Data & Governance',
+          sensitiveHelp: 'Complete when the data involve human participants, Indigenous communities, or other restrictions. Leave blank if not applicable.',
+          citation: 'Citation',
+          methods: 'Methodological Information',
+          dataSpecific: 'Data-Specific Information'
+        },
+        licenses: {
+          'cc-by-4.0': 'Creative Commons Attribution 4.0 International (CC BY 4.0)',
+          'cc0-1.0': 'CC0 1.0 Universal (Public Domain Dedication)',
+          'cc-by-nc-4.0': 'Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)',
+          'ogl-canada-2.0': 'Open Government Licence – Canada (version 2.0)',
+          'restricted': 'Restricted / controlled access (data access agreement required)',
+          'custom': 'Custom licence or specific terms (described below)'
+        },
+        btnAutoCitation: 'Draft citation from metadata',
+        audit: {
+          heading: 'Metadata Completeness Check',
+          score: (done, total, pct) => `${done} / ${total} key items (${pct}%)`,
+          checks: ['Dataset title', 'Brief overview', 'Keywords', 'At least one author name', 'Contact email', 'Valid ORCID iD', 'Collection dates', 'Geographic location', 'Funding or ethics information', 'Recommended citation', 'At least one file documented', 'Collection methods', 'Processing methods', 'Variables defined', 'Missing data codes', 'Software requirements'],
+          note: 'Not every item applies to every dataset; use judgment rather than aiming for 100%.'
+        },
+        fmt: {
+          heading: 'Plain-Text Formatting Options',
+          sep: 'Section Divider Style',
+          sepEquals: 'Double line (=====)', sepDashes: 'Single line (-----)', sepHashes: 'Hash banner (#####)',
+          timestamp: 'Include generation date in header',
+          wrap: 'Wrap lines at 80 characters',
+          omitEmpty: 'Leave out fields that are blank'
+        },
+        export: {
+          heading: 'Ready for Repository Deposit',
+          desc: 'Save this file as <code class="font-mono bg-white/80 px-1.5 py-0.5 rounded border border-brand-200">README.txt</code> in the root folder of your dataset and upload it with your files.',
+          copy: 'Copy Text', download: 'Download README.txt'
+        },
+        draft: {
+          heading: 'Drafts',
+          desc: 'Entries are not stored in your browser and are cleared when you close or reload this page. Save a draft file to continue later or to share with the RDM librarian for review.',
+          save: 'Save Draft',
+        },
+        help: {
+          heading: 'Need Help?',
+          body: (l) => `See the Library’s <a class="text-brand-700 underline" href="${l.rdmGuide}" target="_blank" rel="noopener">Research Data Management guide</a> and <a class="text-brand-700 underline" href="${l.deposit}" target="_blank" rel="noopener">Data Deposit guide</a>, or the <a class="text-brand-700 underline" href="${LINKS.borealis}" target="_blank" rel="noopener">Laurentian University collection in Borealis</a>. Questions: <a class="text-brand-700 underline" href="mailto:${l.email}">${l.email}</a>.`
+        },
+        previewLive: '• Live Preview',
+        copyBtnLabel: 'Copy to Clipboard',
+        copyBtnCopied: 'Copied',
+        btnDownloadPreview: 'Download',
+        previewEncoding: 'UTF-8 Plain Text',
+        previewAria: 'README.txt preview',
+        previewStats: (lines, chars) => `${lines} lines • ${chars.toLocaleString('en-CA')} chars`,
+        footerPrivacy: 'Everything you enter stays on your device: nothing is sent to a server, and the page loads no third-party scripts, fonts, or trackers. Nothing is stored in the browser: entries last only while this page is open, or in draft files you save.',
+        footerAttribution: `Adapted from the <a class="underline hover:text-slate-700" href="${LINKS.mcmaster}" target="_blank" rel="noopener">McMaster University RDM Services README Generator</a> (R. Motorgeanu, D. Lawlor, R. Gaston Jothyraj, D. Evering, and I. Pratt), itself based on <a class="underline hover:text-slate-700" href="${LINKS.cornell}" target="_blank" rel="noopener">Cornell’s README guidance</a>, under <a class="underline hover:text-slate-700" href="${LINKS.ccby}" target="_blank" rel="noopener">CC BY 4.0</a>. Changes: Laurentian defaults, bilingual interface, and additional sections. <a class="underline hover:text-slate-700" href="${LINKS.repo}" target="_blank" rel="noopener">Source code</a>.`,
+        toasts: {
+          langSwitched: 'Language switched to English',
+          copied: 'README.txt copied to clipboard',
+          copyFailed: 'Could not copy automatically. Select the text in the preview and copy it manually.',
+          downloaded: 'Downloaded README.txt',
+          citationGenerated: 'Draft citation created. Check names and details before use.',
+          citationNoDoi: 'Draft citation created with a placeholder DOI. Replace it once the DOI is reserved.',
+          cleared: 'All fields were cleared',
+          draftSaved: 'Draft saved. Use Open Draft to continue from this file later.',
+          draftLoaded: 'Draft opened',
+          draftInvalid: 'That file is not a valid draft from this tool.',
+        },
+        readme: {
+          headerPrefix: 'DATASET README',
+          untitled: '[UNTITLED DATASET]',
+          generatedDate: 'README generated',
+          notSpecified: '[Not specified]',
+          sec1: 'GENERAL INFORMATION',
+          sec2: 'SHARING & ACCESS INFORMATION',
+          sec3: 'DATA & FILE OVERVIEW',
+          sec4: 'METHODOLOGICAL INFORMATION',
+          sec5: 'DATA-SPECIFIC INFORMATION',
+          title: 'Dataset title', version: 'Dataset version', overview: 'Brief overview / abstract', keywords: 'Keywords', language: 'Language(s) of the data',
+          authors: 'Authors / principal investigators', contributors: 'Other contributors & CRediT roles', dates: 'Date(s) of data collection',
+          geo: 'Geographic location(s)', funding: 'Funding / grant information', ethics: 'Research Ethics Board (REB) approval',
+          licence: 'Licence / access restrictions', terms: 'Terms:', sensitive: 'De-identification & sensitive information', consent: 'Consent & conditions of reuse',
+          indigenous: 'Indigenous data governance', citation: 'Recommended citation', related: 'Related publications, code, and other locations of the data',
+          inventory: 'File inventory', structure: 'File naming, folder structure & file relationships', versions: 'Version history & updates',
+          notIncluded: 'Related data not included', software: 'Software needed to open or use the files',
+          collection: 'Data collection methods', processing: 'Data processing methods', instruments: 'Instruments, software & versions used',
+          standards: 'Standards & calibration', qa: 'Quality assurance procedures', qualityCodes: 'Codes for questionable or outlier data',
+          variables: 'Variable definitions', missing: 'Missing data codes & abbreviations',
+          authorLabel: 'Author', aName: 'Name:', aRole: 'Role:', aInst: 'Institution:', aOrcid: 'ORCID:', aRor: 'ROR ID:', aAddress: 'Address:', aEmail: 'Email:',
+          unnamedFile: (i) => `[Unnamed file ${i}]`, fileDesc: 'Description:', fileCreated: 'Created:',
+          varFile: 'File:', varUnspecifiedFile: '[File not specified]', varDefinition: 'Definition:', varUnits: 'Units:', varValues: 'Values / codes:',
+          endBanner: 'END OF README',
+          citeDefaultAuthor: 'Author, A.', citeDefaultTitle: 'Dataset title', citeVersion: (v) => `(Version ${v})`, citeType: '[Data set]'
+        }
+      },
+
+      fr: {
+        pageTitle: 'Générateur de fichier README | Gestion des données de recherche (Université Laurentienne)',
+        skipLink: 'Passer au formulaire',
+        formLabel: 'Formulaire de métadonnées README',
+        wizardNav: 'Progression',
+        headerTitle: 'Générateur de fichier README',
+        headerBadge: 'GDR Laurentienne',
+        headerSubtitle: 'Créez une documentation texte normalisée pour les jeux de données de recherche de l’Université Laurentienne',
+        btnOpenDraft: 'Ouvrir un brouillon',
+        btnReset: 'Réinitialiser',
+        modalTitle: 'Réinitialiser tous les champs ?',
+        modalBody: 'Cette action effacera tout ce que vous avez saisi. Enregistrez d’abord un fichier de brouillon si vous pourriez en avoir besoin. Cette opération est irréversible.',
+        modalCancel: 'Annuler',
+        modalConfirm: 'Oui, tout effacer',
+        requiredSr: '(obligatoire)',
+        optional: 'facultatif',
+        steps: [
+          { title: 'Infos générales', sub: 'Titre, auteurs, dates', heading: '1. Informations générales', desc: 'Métadonnées descriptives de base qui identifient le jeu de données, ses créateurs et le contexte de la collecte.' },
+          { title: 'Partage et accès', sub: 'Licence, éthique, citation', heading: '2. Partage et accès', desc: 'Conditions de réutilisation, données sensibles et gouvernance, citation et productions associées.' },
+          { title: 'Données et fichiers', sub: 'Inventaire, versions', heading: '3. Aperçu des données et des fichiers', desc: 'Chaque fichier du dépôt, l’organisation et les liens entre les fichiers, et leur évolution dans le temps.' },
+          { title: 'Méthodes et variables', sub: 'Collecte, traitement, codes', heading: '4. Méthodes et variables', desc: 'La façon dont les données ont été recueillies, traitées et vérifiées, et la signification de chaque variable. Ces sections sont essentielles à la réutilisation.' },
+          { title: 'Révision et export', sub: 'Vérifier et télécharger', heading: '5. Révision et exportation de README.txt', desc: 'Vérifiez l’exhaustivité, choisissez les options de mise en forme, puis copiez ou téléchargez votre fichier README.' }
+        ],
+        stepIndicator: (cur, total) => `Étape ${cur} sur ${total}`,
+        btnPrev: 'Précédent',
+        btnNext: 'Étape suivante',
+        fields: {
+          datasetTitle: { lbl: 'Titre du jeu de données', help: 'Utilisez un titre descriptif identique à celui de votre dépôt (évitez les noms génériques comme « Donnees_Finales »).', ph: 'ex. : Étude longitudinale de la qualité de l’eau des lacs boréaux du bassin de Sudbury (2022–2025)' },
+          datasetVersion: { lbl: 'Version du jeu de données', help: 'Numéro de version de cette diffusion.', ph: 'ex. : 1.0' },
+          dataLanguage: { lbl: 'Langue(s) des données', help: 'Langue des textes, des réponses ou de la documentation contenus dans les fichiers.', ph: 'ex. : français; anglais' },
+          briefOverview: { lbl: 'Bref aperçu / Résumé', help: 'Résumez l’objectif, la nature et la portée du jeu de données en 2 ou 3 phrases.', ph: 'ex. : Ce jeu de données comprend des mesures physico-chimiques bimensuelles des eaux de surface recueillies dans 18 lacs boréaux...' },
+          keywords: { lbl: 'Mots-clés', help: 'Séparez les termes par des points-virgules; privilégiez les vocabulaires contrôlés de votre discipline.', ph: 'ex. : qualité de l’eau; lacs boréaux; métaux traces; rétablissement des écosystèmes' },
+          contributors: { lbl: 'Autres contributeurs et rôles CRediT', help: 'Indiquez les assistants de recherche, techniciens, analystes et autres personnes ayant participé à la collecte, au traitement, à l’analyse ou au dépôt, avec leurs contributions.', ph: 'ex. : Jordan Lee (Curation des données, Validation); Priya Patel (Investigation)',
+            tip: '<strong class="block text-amber-300 mb-1">Taxonomie CRediT</strong>La taxonomie des rôles des contributeurs (CRediT) définit 14 rôles normalisés, comme <em>Curation des données</em>, <em>Investigation</em>, <em>Méthodologie</em>, <em>Logiciel</em> et <em>Validation</em>.' },
+          collectionDates: { lbl: 'Date(s) de collecte des données', help: 'ISO 8601 : <code class="bg-slate-100 px-1 rounded">AAAA-MM-JJ</code>; pour une période, <code class="bg-slate-100 px-1 rounded">AAAA-MM-JJ/AAAA-MM-JJ</code>', ph: 'ex. : 2023-05-01/2025-10-31' },
+          geoLocation: { lbl: 'Lieu(x) géographique(s)', help: 'Ville, province ou État, pays, ou coordonnées', ph: 'ex. : Grand Sudbury, Ontario, Canada (46,4667° N, 80,9667° O)' },
+          fundingInfo: { lbl: 'Financement / Subventions', help: 'Nom(s) des organismes subventionnaires et numéros de subvention', ph: 'ex. : Subvention à la découverte du CRSNG [numéro]' },
+          ethicsApproval: { lbl: 'Approbation du Comité d’éthique de la recherche (CÉR)', help: 'Nom du comité et numéro de dossier ou de protocole (ou S.O.)', ph: 'ex. : CÉR de l’Université Laurentienne, dossier no [numéro] (ou S.O.)',
+            tip: '<strong class="block text-amber-300 mb-1">Éthique de la recherche (CÉR / REB)</strong>Indiquez le nom du comité (ex. : Comité d’éthique de la recherche de l’Université Laurentienne) et le numéro de dossier ou de protocole, ou S.O. si sans objet.' },
+          licenseSelect: { lbl: 'Licence / Restrictions d’accès', help: 'Sélectionnez la licence sous laquelle ce jeu de données est diffusé.',
+            tip: '<strong class="block text-amber-300 mb-1">Choisir une licence de données</strong><ul class="list-disc pl-4 space-y-1"><li><strong>CC BY 4.0 :</strong> toute réutilisation permise avec attribution.</li><li><strong>CC0 1.0 :</strong> transfert dans le domaine public; l’attribution demeure une norme savante, mais n’est pas une obligation légale.</li><li><strong>Accès restreint :</strong> peut convenir lorsque la confidentialité des participants, les modalités du consentement, des contrats ou des ententes de gouvernance communautaire limitent le partage. Les métadonnées de fichiers restreints peuvent tout de même être ouvertes.</li></ul>' },
+          customLicenseText: { lbl: 'Précisez la licence personnalisée ou les conditions d’accès', ph: 'Décrivez comment demander l’accès, la fin de l’embargo ou les conditions particulières...' },
+          sensitiveData: { lbl: 'Dépersonnalisation et renseignements sensibles', help: 'Décrivez les identifiants directs et indirects retirés ou modifiés, ainsi que tout risque résiduel de divulgation.', ph: 'ex. : Noms et codes postaux retirés; âges regroupés par tranches de 10 ans; réponses ouvertes révisées pour retirer les détails identificatoires.' },
+          consentReuse: { lbl: 'Consentement et conditions de réutilisation', help: 'Résumez ce à quoi les participants ont consenti en matière de partage, et toute condition d’utilisation secondaire.', ph: 'ex. : Les participants ont consenti au partage de données dépersonnalisées pour la recherche en santé non commerciale.' },
+          indigenousGovernance: { lbl: 'Gouvernance des données autochtones', help: 'Indiquez les ententes communautaires, protocoles de partage ou principes de gouvernance applicables, et qui prend les décisions d’accès.', ph: 'ex. : Les décisions d’accès relèvent du comité de gouvernance des données de [communauté / organisme] en vertu d’une entente de recherche datée du AAAA-MM-JJ.',
+            tip: '<strong class="block text-amber-300 mb-1">Gouvernance des données autochtones</strong>Lorsque les données concernent des communautés des Premières Nations, inuites ou métisses, les conditions de gouvernance sont fixées par entente avec ces communautés. Parmi les cadres de référence : les principes de PCAP® des Premières Nations (propriété, contrôle, accès et possession) et les principes CARE pour la gouvernance des données autochtones.' },
+          pubYear: { lbl: 'Année de publication', help: 'Année de publication (prévue) du jeu de données.', ph: 'ex. : 2026' },
+          repository: { lbl: 'Dépôt / Éditeur', help: 'Lieu de dépôt du jeu de données.', ph: 'ex. : Borealis' },
+          doi: { lbl: 'DOI', help: 'Réservez un DOI dans Borealis avant de finaliser, ou laissez vide pour l’instant.', ph: 'ex. : 10.5683/SP3/XXXXXX' },
+          recommendedCitation: { lbl: 'Citation recommandée', help: 'Une fois le DOI réservé, comparez avec la citation affichée par Borealis et utilisez celle du dépôt en cas de différence.', ph: 'ex. : Lin-Chakraborty, M. et O’Connor, L. (2026). Étude longitudinale de la qualité de l’eau des lacs boréaux (version 1.0) [Jeu de données]. Borealis. https://doi.org/10.5683/SP3/XXXXXX' },
+          relatedLinks: { lbl: 'Publications, code et autres emplacements des données', help: 'DOI ou URL pérennes des articles, du code d’analyse, des protocoles ou d’autres copies des données.', ph: 'ex. :\n- Article associé : https://doi.org/10.XXXX/XXXXX\n- Scripts d’analyse : https://doi.org/10.XXXX/XXXXX' },
+          folderStructure: { lbl: 'Nommage, structure des dossiers et liens entre fichiers', help: 'Expliquez l’arborescence, la façon dont les noms de fichiers encodent les dates, sites ou versions, et les liens entre les fichiers.', ph: 'ex. : Les fichiers suivent la convention [IDSite]_[AAAAMMJJ]_[TypeDonnees].csv. Les exportations brutes sont dans /donnees_brutes/; les tableaux nettoyés qui en sont dérivés sont dans /donnees_traitees/.' },
+          versionHistory: { lbl: 'Historique des versions et mises à jour', help: 'Dates et nature des modifications depuis la première diffusion, le cas échéant.', ph: 'ex. : v1.1 (2026-03-02) : correction des unités du calcium dans le fichier 1.' },
+          relatedDataNotIncluded: { lbl: 'Données connexes non incluses', help: 'Données recueillies mais non partagées dans ce dépôt, raison et emplacement, le cas échéant.', ph: 'ex. : Les enregistrements audio des entrevues ne sont pas partagés, conformément à l’approbation du CÉR.' },
+          softwareRequired: { lbl: 'Logiciels nécessaires pour ouvrir ou utiliser les fichiers', help: 'Logiciels, langages ou bibliothèques (avec versions) nécessaires pour ouvrir ou exécuter les fichiers.', ph: 'ex. : Les fichiers CSV s’ouvrent dans tout tableur; les scripts requièrent R (>= 4.3) avec tidyverse' },
+          collectionMethods: { lbl: 'Méthodes de collecte des données', help: 'Comment les données ont été recueillies ou produites. Citez ou liez les protocoles et la publication décrivant le devis de recherche.', ph: 'ex. : L’eau de surface a été échantillonnée toutes les deux semaines (mai à octobre) à 0,5 m de profondeur selon le protocole de [référence]...' },
+          processingMethods: { lbl: 'Méthodes de traitement des données', help: 'Comment les données brutes ont été nettoyées, transformées ou dérivées pour produire les fichiers fournis.', ph: 'ex. : Les exportations des capteurs ont été fusionnées par site et par date; les valeurs hors plage ont été signalées; les unités ont été normalisées en µg/L.' },
+          instruments: { lbl: 'Instruments, logiciels et versions utilisés', help: 'Instruments, modèles et logiciels (avec numéros de version) nécessaires pour comprendre comment les données ont été produites.', ph: 'ex. : Sonde YSI EXO2; ICP-MS Agilent 7900; R 4.3.2' },
+          standards: { lbl: 'Normes et étalonnage', help: 'Étalons de référence, procédures d’étalonnage ou normes disciplinaires suivies, le cas échéant.', ph: 'ex. : Sondes étalonnées avant chaque journée de terrain avec des tampons certifiés pH 4, 7 et 10.' },
+          qaProcedures: { lbl: 'Procédures d’assurance qualité', help: 'Vérifications effectuées (doublons, blancs, contrôles de plage, double saisie, accord inter-codeurs, etc.).', ph: 'ex. : 10 % de doublons et de blancs de terrain; contrôles de plage automatisés; examen manuel des valeurs aberrantes.' },
+          qualityCodes: { lbl: 'Codes pour les données douteuses ou aberrantes', help: 'Indicateurs utilisés pour signaler des valeurs de faible qualité, douteuses ou aberrantes.', ph: 'ex. : Q = douteuse (échec du contrôle de plage); E = valeur estimée' },
+          missingDataCodes: { lbl: 'Codes de données manquantes et abréviations', help: 'Définissez les valeurs utilisées pour les observations manquantes et expliquez les abréviations ou formats particuliers.', ph: 'ex. : NA = non prélevé; -999 = défaillance du capteur; BDL = sous la limite de détection' }
+        },
+        authors: {
+          heading: 'Auteurs / Chercheurs principaux',
+          help: 'Indiquez les auteurs dans l’ordre où ils doivent figurer dans la citation. Si possible, nommez aussi une deuxième personne pouvant répondre aux questions sur les données (ex. : superviseur ou gestionnaire des données), au cas où un chercheur change d’établissement ou prend sa retraite.',
+          add: 'Ajouter un auteur',
+          card: 'Auteur',
+          name: 'Nom complet', phName: 'ex. : Maya Lin-Chakraborty',
+          role: 'Rôle', phRole: 'ex. : Chercheuse principale',
+          inst: 'Établissement / Affiliation', phInst: 'ex. : Université Laurentienne',
+          email: 'Adresse courriel', phEmail: 'ex. : chercheur@laurentienne.ca',
+          orcid: 'Identifiant ORCID',
+          tipOrcid: '<strong class="text-amber-300 block mb-0.5">Identifiant ORCID</strong>Identifiant persistant de 16 caractères (ex. : <code class="text-slate-300">0000-0002-1825-0097</code>, le dossier d’essai ORCID du personnage fictif Josiah Carberry).',
+          orcidInvalid: 'Cet identifiant ORCID ne semble pas valide (format 0000-0000-0000-000X, avec un chiffre de contrôle valide).',
+          orcidValid: 'Format d’identifiant ORCID valide.',
+          ror: 'Identifiant ROR de l’établissement',
+          tipRor: '<strong class="text-amber-300 block mb-0.5">Research Organization Registry (ROR)</strong>Identifiant persistant des établissements de recherche (ex. : <code class="text-slate-300">https://ror.org/03rcwtr18</code> pour l’Université Laurentienne).',
+          address: 'Adresse de l’établissement', phAddress: 'ex. : 935, chemin du lac Ramsey, Sudbury (Ontario) P3E 2C6',
+          moveUp: (n) => `Monter l’auteur ${n}`, moveDown: (n) => `Descendre l’auteur ${n}`, remove: (n) => `Retirer l’auteur ${n}`,
+          defaultRole1: 'Chercheur principal / Chercheuse principale', defaultRole2: 'Cochercheur / Personne-ressource pour les données', defaultRoleExtra: 'Coauteur / Coautrice'
+        },
+        files: {
+          heading: 'Inventaire des fichiers',
+          help: 'Énumérez chaque fichier de données, dictionnaire de données, script ou dossier compris dans le jeu de données.',
+          add: 'Ajouter un fichier', card: 'Fichier',
+          filename: 'Nom du fichier', phFilename: 'ex. : releve_bassin_2025.csv',
+          format: 'Format', phFormat: 'ex. : CSV, NetCDF, PDF',
+          description: 'Brève description', phDescription: 'Résumé des variables ou du contenu',
+          dimensions: 'Lignes / Variables', phDimensions: 'ex. : 1 200 lignes x 14 colonnes',
+          created: 'Date de création', phCreated: 'AAAA-MM-JJ',
+          remove: (n) => `Retirer le fichier ${n}`
+        },
+        variables: {
+          heading: 'Définition des variables',
+          help: 'Définissez chaque variable (colonne) des fichiers tabulaires : nom complet, définition, unités et valeurs admissibles. Pour un grand jeu de données, vous pouvez plutôt renvoyer à un dictionnaire de données inscrit dans l’inventaire.',
+          add: 'Ajouter une variable', card: 'Variable',
+          file: 'Fichier', phFile: 'ex. : releve_bassin_2025.csv',
+          name: 'Nom de la variable', phName: 'ex. : cod_mgl',
+          definition: 'Nom complet / Définition', phDefinition: 'ex. : Concentration de carbone organique dissous',
+          units: 'Unités', phUnits: 'ex. : mg/L',
+          values: 'Valeurs admissibles / Codes', phValues: 'ex. : 0–50; NA = non prélevé',
+          remove: (n) => `Retirer la variable ${n}`
+        },
+        headings: {
+          sensitive: 'Données sensibles et gouvernance',
+          sensitiveHelp: 'À remplir lorsque les données concernent des participants humains, des communautés autochtones ou d’autres restrictions. Laissez vide si sans objet.',
+          citation: 'Citation',
+          methods: 'Renseignements méthodologiques',
+          dataSpecific: 'Renseignements propres aux données'
+        },
+        licenses: {
+          'cc-by-4.0': 'Creative Commons Attribution 4.0 International (CC BY 4.0)',
+          'cc0-1.0': 'CC0 1.0 universel (transfert dans le domaine public)',
+          'cc-by-nc-4.0': 'Creative Commons Attribution - Pas d’utilisation commerciale 4.0 International (CC BY-NC 4.0)',
+          'ogl-canada-2.0': 'Licence du gouvernement ouvert – Canada (version 2.0)',
+          'restricted': 'Accès restreint ou contrôlé (entente d’accès aux données requise)',
+          'custom': 'Licence personnalisée ou conditions particulières (décrites ci-dessous)'
+        },
+        btnAutoCitation: 'Ébaucher la citation à partir des métadonnées',
+        audit: {
+          heading: 'Vérification de l’exhaustivité des métadonnées',
+          score: (done, total, pct) => `${done} / ${total} éléments clés (${pct} %)`,
+          checks: ['Titre du jeu de données', 'Bref aperçu', 'Mots-clés', 'Au moins un nom d’auteur', 'Courriel de contact', 'Identifiant ORCID valide', 'Dates de collecte', 'Lieu géographique', 'Financement ou éthique', 'Citation recommandée', 'Au moins un fichier documenté', 'Méthodes de collecte', 'Méthodes de traitement', 'Variables définies', 'Codes de données manquantes', 'Logiciels requis'],
+          note: 'Tous les éléments ne s’appliquent pas à tous les jeux de données; faites preuve de jugement plutôt que de viser 100 %.'
+        },
+        fmt: {
+          heading: 'Options de mise en forme du texte brut',
+          sep: 'Style des séparateurs de section',
+          sepEquals: 'Ligne double (=====)', sepDashes: 'Ligne simple (-----)', sepHashes: 'Bannière croisillons (#####)',
+          timestamp: 'Inclure la date de génération dans l’en-tête',
+          wrap: 'Couper les lignes à 80 caractères',
+          omitEmpty: 'Omettre les champs laissés vides'
+        },
+        export: {
+          heading: 'Prêt pour le dépôt',
+          desc: 'Enregistrez ce fichier sous le nom <code class="font-mono bg-white/80 px-1.5 py-0.5 rounded border border-brand-200">README.txt</code> à la racine de votre jeu de données et téléversez-le avec vos fichiers.',
+          copy: 'Copier le texte', download: 'Télécharger README.txt'
+        },
+        draft: {
+          heading: 'Brouillons',
+          desc: 'Vos saisies ne sont pas conservées dans le navigateur et sont effacées à la fermeture ou au rechargement de la page. Enregistrez un fichier de brouillon pour poursuivre plus tard ou pour le faire réviser par le bibliothécaire en GDR.',
+          save: 'Enregistrer le brouillon',
+        },
+        help: {
+          heading: 'Besoin d’aide ?',
+          body: (l) => `Consultez le <a class="text-brand-700 underline" href="${l.rdmGuide}" target="_blank" rel="noopener">guide de gestion des données de recherche</a> et le <a class="text-brand-700 underline" href="${l.deposit}" target="_blank" rel="noopener">guide sur le dépôt de données</a> (en anglais) de la Bibliothèque, ou la <a class="text-brand-700 underline" href="${LINKS.borealis}" target="_blank" rel="noopener">collection de l’Université Laurentienne dans Borealis</a>. Questions : <a class="text-brand-700 underline" href="mailto:${l.email}">${l.email}</a>.`
+        },
+        previewLive: '• Aperçu en direct',
+        copyBtnLabel: 'Copier',
+        copyBtnCopied: 'Copié',
+        btnDownloadPreview: 'Télécharger',
+        previewEncoding: 'Texte brut UTF-8',
+        previewAria: 'Aperçu de README.txt',
+        previewStats: (lines, chars) => `${lines} lignes • ${chars.toLocaleString('fr-CA')} car.`,
+        footerPrivacy: 'Vos saisies restent sur votre appareil : rien n’est transmis à un serveur, et la page ne charge aucun script, police ou traceur tiers. Rien n’est conservé dans le navigateur : vos saisies ne durent que tant que la page est ouverte, ou dans les fichiers de brouillon que vous enregistrez.',
+        footerAttribution: `Adapté du <a class="underline hover:text-slate-700" href="${LINKS.mcmaster}" target="_blank" rel="noopener">générateur de README des services de GDR de l’Université McMaster</a> (R. Motorgeanu, D. Lawlor, R. Gaston Jothyraj, D. Evering et I. Pratt), lui-même fondé sur les <a class="underline hover:text-slate-700" href="${LINKS.cornell}" target="_blank" rel="noopener">recommandations de Cornell</a>, sous licence <a class="underline hover:text-slate-700" href="${LINKS.ccby}" target="_blank" rel="noopener">CC BY 4.0</a>. Modifications : paramètres de la Laurentienne, interface bilingue et sections supplémentaires. <a class="underline hover:text-slate-700" href="${LINKS.repo}" target="_blank" rel="noopener">Code source</a>.`,
+        toasts: {
+          langSwitched: 'Langue changée en français',
+          copied: 'README.txt copié dans le presse-papiers',
+          copyFailed: 'Copie automatique impossible. Sélectionnez le texte dans l’aperçu et copiez-le manuellement.',
+          downloaded: 'Fichier README.txt téléchargé',
+          citationGenerated: 'Ébauche de citation créée. Vérifiez les noms et les détails avant de l’utiliser.',
+          citationNoDoi: 'Ébauche de citation créée avec un DOI fictif. Remplacez-le une fois le DOI réservé.',
+          cleared: 'Tous les champs ont été effacés',
+          draftSaved: 'Brouillon enregistré. Utilisez « Ouvrir un brouillon » pour reprendre à partir de ce fichier.',
+          draftLoaded: 'Brouillon ouvert',
+          draftInvalid: 'Ce fichier n’est pas un brouillon valide de cet outil.',
+        },
+        readme: {
+          headerPrefix: 'FICHIER README DU JEU DE DONNÉES',
+          untitled: '[JEU DE DONNÉES SANS TITRE]',
+          generatedDate: 'README généré le',
+          notSpecified: '[Non précisé]',
+          sec1: 'INFORMATIONS GÉNÉRALES',
+          sec2: 'PARTAGE ET ACCÈS',
+          sec3: 'APERÇU DES DONNÉES ET DES FICHIERS',
+          sec4: 'RENSEIGNEMENTS MÉTHODOLOGIQUES',
+          sec5: 'RENSEIGNEMENTS PROPRES AUX DONNÉES',
+          title: 'Titre du jeu de données', version: 'Version du jeu de données', overview: 'Bref aperçu / résumé', keywords: 'Mots-clés', language: 'Langue(s) des données',
+          authors: 'Auteurs / chercheurs principaux', contributors: 'Autres contributeurs et rôles CRediT', dates: 'Date(s) de collecte des données',
+          geo: 'Lieu(x) géographique(s)', funding: 'Financement / subventions', ethics: 'Approbation du Comité d’éthique de la recherche (CÉR)',
+          licence: 'Licence / restrictions d’accès', terms: 'Conditions :', sensitive: 'Dépersonnalisation et renseignements sensibles', consent: 'Consentement et conditions de réutilisation',
+          indigenous: 'Gouvernance des données autochtones', citation: 'Citation recommandée', related: 'Publications, code et autres emplacements des données',
+          inventory: 'Inventaire des fichiers', structure: 'Nommage, structure des dossiers et liens entre fichiers', versions: 'Historique des versions et mises à jour',
+          notIncluded: 'Données connexes non incluses', software: 'Logiciels nécessaires pour ouvrir ou utiliser les fichiers',
+          collection: 'Méthodes de collecte des données', processing: 'Méthodes de traitement des données', instruments: 'Instruments, logiciels et versions utilisés',
+          standards: 'Normes et étalonnage', qa: 'Procédures d’assurance qualité', qualityCodes: 'Codes pour les données douteuses ou aberrantes',
+          variables: 'Définition des variables', missing: 'Codes de données manquantes et abréviations',
+          authorLabel: 'Auteur', aName: 'Nom :', aRole: 'Rôle :', aInst: 'Établissement :', aOrcid: 'ORCID :', aRor: 'ID ROR :', aAddress: 'Adresse :', aEmail: 'Courriel :',
+          unnamedFile: (i) => `[Fichier sans nom ${i}]`, fileDesc: 'Description :', fileCreated: 'Créé le :',
+          varFile: 'Fichier :', varUnspecifiedFile: '[Fichier non précisé]', varDefinition: 'Définition :', varUnits: 'Unités :', varValues: 'Valeurs / codes :',
+          endBanner: 'FIN DU FICHIER README',
+          citeDefaultAuthor: 'Auteur, A.', citeDefaultTitle: 'Titre du jeu de données', citeVersion: (v) => `(version ${v})`, citeType: '[Jeu de données]'
+        }
+      }
+    };
+
+    /* =====================================================================
+       FORM SCHEMA  (drives rendering, translation, and state)
+       type: text | textarea | select | heading | block
+       ===================================================================== */
+    const SCHEMA = [
+      [ // Step 1
+        { id: 'datasetTitle', type: 'text', full: true },
+        { id: 'datasetVersion', type: 'text' },
+        { id: 'dataLanguage', type: 'text' },
+        { id: 'briefOverview', type: 'textarea', rows: 3, full: true },
+        { id: 'keywords', type: 'text', full: true },
+        { type: 'block', block: 'authors' },
+        { id: 'contributors', type: 'textarea', rows: 2, full: true, tip: true },
+        { id: 'collectionDates', type: 'text' },
+        { id: 'geoLocation', type: 'text' },
+        { id: 'fundingInfo', type: 'text' },
+        { id: 'ethicsApproval', type: 'text', tip: true }
+      ],
+      [ // Step 2
+        { type: 'block', block: 'licence' },
+        { type: 'heading', key: 'sensitive', helpKey: 'sensitiveHelp' },
+        { id: 'sensitiveData', type: 'textarea', rows: 2, full: true },
+        { id: 'consentReuse', type: 'textarea', rows: 2, full: true },
+        { id: 'indigenousGovernance', type: 'textarea', rows: 2, full: true, tip: true },
+        { type: 'heading', key: 'citation' },
+        { id: 'pubYear', type: 'text' },
+        { id: 'repository', type: 'text' },
+        { id: 'doi', type: 'text', full: true },
+        { type: 'block', block: 'citation' },
+        { id: 'relatedLinks', type: 'textarea', rows: 3, full: true }
+      ],
+      [ // Step 3
+        { type: 'block', block: 'files' },
+        { id: 'folderStructure', type: 'textarea', rows: 3, full: true },
+        { id: 'versionHistory', type: 'textarea', rows: 2, full: true },
+        { id: 'relatedDataNotIncluded', type: 'textarea', rows: 2, full: true },
+        { id: 'softwareRequired', type: 'text', full: true }
+      ],
+      [ // Step 4
+        { type: 'heading', key: 'methods' },
+        { id: 'collectionMethods', type: 'textarea', rows: 4, full: true },
+        { id: 'processingMethods', type: 'textarea', rows: 3, full: true },
+        { id: 'instruments', type: 'textarea', rows: 2, full: true },
+        { id: 'standards', type: 'textarea', rows: 2, full: true },
+        { id: 'qaProcedures', type: 'textarea', rows: 2, full: true },
+        { id: 'qualityCodes', type: 'textarea', rows: 2, full: true },
+        { type: 'heading', key: 'dataSpecific' },
+        { type: 'block', block: 'variables' },
+        { id: 'missingDataCodes', type: 'textarea', rows: 2, full: true }
+      ],
+      [ // Step 5
+        { type: 'block', block: 'review' }
+      ]
+    ];
+
+    const TEXT_FIELDS = SCHEMA.flat().filter(f => f.id).map(f => f.id).concat(['customLicenseText', 'recommendedCitation']);
+
+    /* =====================================================================
+       STATE
+       ===================================================================== */
+    const uid = (p) => p + '_' + Math.random().toString(36).slice(2, 9);
+    const getDefaultInstitutionName = (lang) => (lang === 'fr' ? INST_NAME_FR : INST_NAME_EN);
+
+    const createEmptyAuthor = (role = '', lang = 'en') => ({
+      id: uid('auth'), name: '', role, institution: getDefaultInstitutionName(lang),
+      orcid: '', ror: DEFAULT_ROR, address: DEFAULT_ADDRESS, email: ''
+    });
+    const createEmptyFile = () => ({ id: uid('file'), filename: '', format: '', description: '', dimensions: '', created: '' });
+    const createEmptyVariable = () => ({ id: uid('var'), file: '', name: '', definition: '', units: '', values: '' });
+
+    function createDefaultState(lang = 'en') {
+      const t = I18N[lang];
+      const s = { lang, currentStep: 1 };
+      TEXT_FIELDS.forEach(id => { s[id] = ''; });
+      Object.assign(s, {
+        licenseSelect: 'cc-by-4.0',
+        repository: DEFAULT_REPOSITORY,
+        pubYear: String(new Date().getFullYear()),
+        authors: [createEmptyAuthor(t.authors.defaultRole1, lang)],
+        files: [createEmptyFile()],
+        variables: [createEmptyVariable()],
+        separatorStyle: 'equals',
+        includeTimestamp: true,
+        wrapLines: true,
+        omitEmpty: false
+      });
+      return s;
+    }
+
+    let state = createDefaultState('en');
+
+    /* =====================================================================
+       UTILITIES
+       ===================================================================== */
+    function esc(str) {
+      if (str === undefined || str === null) return '';
+      return String(str).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/'/g, '&#39;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    }
+    const $ = (id) => document.getElementById(id);
+    const T = () => I18N[state.lang];
+
+    let toastTimer = null;
+    function showToast(message) {
+      $('toast-message').textContent = message;
+      $('toast-banner').classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => $('toast-banner').classList.add('hidden'), 3500);
+    }
+
+    // ORCID iD validation (ISO 7064 MOD 11-2 check digit)
+    function normalizeOrcid(raw) {
+      if (!raw) return '';
+      return String(raw).trim().replace(/^https?:\/\/(www\.)?orcid\.org\//i, '').toUpperCase();
+    }
+    function isValidOrcid(raw) {
+      const id = normalizeOrcid(raw);
+      if (!/^\d{4}-\d{4}-\d{4}-\d{3}[\dX]$/.test(id)) return false;
+      const digits = id.replace(/-/g, '');
+      let total = 0;
+      for (let i = 0; i < 15; i++) total = (total + Number(digits[i])) * 2;
+      const result = (12 - (total % 11)) % 11;
+      return digits[15] === (result === 10 ? 'X' : String(result));
+    }
+
+    function normalizeDoi(raw) {
+      const d = (raw || '').trim();
+      if (!d) return '';
+      if (/^https?:\/\//i.test(d)) return d;
+      return 'https://doi.org/' + d.replace(/^doi:\s*/i, '');
+    }
+
+    // Citation name formatting: "Maya Lin-Chakraborty" -> "Lin-Chakraborty, M."
+    const HONORIFICS = /^(dr|dre|drs|prof|professor|professeur|professeure|pr|mr|mrs|ms|mx|m|mme|mlle)\.?\s+/i;
+    const SUFFIXES = /,?\s+(phd|ph\.d\.|md|m\.d\.|msc|m\.sc\.|ma|mba|rn|jr\.?|sr\.?|ii|iii)$/i;
+    const PARTICLES = ['van', 'von', 'der', 'den', 'de', 'del', 'della', 'di', 'da', 'du', 'des', 'la', 'le', 'st.', 'saint', 'bin', 'al'];
+    function initials(given) {
+      return given.split(/\s+/).filter(Boolean).map(part =>
+        part.split('-').filter(Boolean).map(p => p.charAt(0).toUpperCase() + '.').join('-')
+      ).join(' ');
+    }
+    function formatCitationName(full) {
+      let n = full.trim();
+      while (HONORIFICS.test(n)) n = n.replace(HONORIFICS, '');
+      while (SUFFIXES.test(n)) n = n.replace(SUFFIXES, '');
+      if (!n) return '';
+      if (n.includes(',')) {
+        const [surname, given] = n.split(',').map(s => s.trim());
+        return given ? `${surname}, ${initials(given)}` : surname;
+      }
+      const parts = n.split(/\s+/);
+      if (parts.length === 1) return parts[0];
+      let i = parts.length - 1;
+      while (i > 1 && PARTICLES.includes(parts[i - 1].toLowerCase())) i--;
+      const surname = parts.slice(i).join(' ');
+      const given = parts.slice(0, i).join(' ');
+      return `${surname}, ${initials(given)}`;
+    }
+    function joinCitationNames(names, lang) {
+      if (names.length === 0) return '';
+      if (names.length === 1) return names[0];
+      if (lang === 'fr') return names.slice(0, -1).join(', ') + ' et ' + names[names.length - 1];
+      return names.slice(0, -1).join(', ') + ', & ' + names[names.length - 1];
+    }
+
+    // Plain-text wrapping that preserves indentation and hanging indents for list items
+    function wrapLine(line, width) {
+      if (line.length <= width) return [line];
+      const m = line.match(/^(\s*)((?:[-*•]|\d+\.)\s+)?/);
+      const lead = m[1] + (m[2] || '');
+      const hang = ' '.repeat(lead.length);
+      const words = line.slice(lead.length).split(/\s+/).filter(Boolean);
+      const out = [];
+      let cur = lead;
+      let curHasWord = false;
+      words.forEach(w => {
+        const candidate = curHasWord ? cur + ' ' + w : cur + w;
+        if (candidate.length > width && curHasWord) {
+          out.push(cur);
+          cur = hang + w;
+        } else {
+          cur = candidate;
+        }
+        curHasWord = true;
+      });
+      out.push(cur);
+      return out;
+    }
+
+    /* =====================================================================
+       RENDERING
+       ===================================================================== */
+    const INPUT_CLS = 'w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder-slate-400 focus:border-brand-700 focus:ring-2 focus:ring-brand-700/20 outline-none transition';
+    const SMALL_INPUT_CLS = 'w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 placeholder-slate-400 focus:border-brand-700 focus:ring-2 focus:ring-brand-700/20 outline-none';
+    const INFO_ICON = '<svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/></svg>';
+    const PLUS_ICON = '<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" /></svg>';
+    const TRASH_ICON = '<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>';
+
+    let tipCounter = 0;
+    function tooltip(html, label) {
+      const tid = 'tip-' + (++tipCounter);
+      return `<span class="relative inline-block align-middle">
+          <button type="button" class="tooltip-trigger text-slate-400 hover:text-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-700/40 p-0.5 rounded-full cursor-pointer" aria-label="${esc(label)}" aria-expanded="false" aria-controls="${tid}">${INFO_ICON}</button>
+          <span id="${tid}" role="note" class="tooltip-popover hidden absolute left-0 bottom-7 z-40 w-72 p-3 bg-slate-900 text-white text-xs font-normal rounded-xl shadow-xl leading-relaxed">${html}</span>
+        </span>`;
+    }
+
+    function renderField(f) {
+      const t = T();
+      const L = t.fields[f.id];
+      const span = f.full ? 'sm:col-span-2' : '';
+      const helpId = `${f.id}-help`;
+      const req = f.required ? ` <span class="text-red-600" aria-hidden="true">*</span><span class="sr-only"> ${t.requiredSr}</span>` : '';
+      const tip = f.tip ? tooltip(L.tip, L.lbl) : '';
+      const describedBy = L.help ? helpId : '';
+      const common = `id="${f.id}" name="${f.id}" data-field="${f.id}" ${describedBy ? `aria-describedby="${describedBy}"` : ''} ${f.required ? 'required aria-required="true"' : ''} placeholder="${esc(L.ph || '')}"`;
+      const control = f.type === 'textarea'
+        ? `<textarea ${common} rows="${f.rows || 3}" class="${INPUT_CLS}">${esc(state[f.id])}</textarea>`
+        : `<input type="text" ${common} value="${esc(state[f.id])}" class="${INPUT_CLS}" />`;
+      const err = '';
+      return `<div class="${span}">
+          <div class="flex items-center gap-1.5">
+            <label for="${f.id}" class="block text-sm font-semibold text-slate-800">${esc(L.lbl)}${req}</label>${tip}
+          </div>
+          ${L.help ? `<p id="${helpId}" class="text-xs text-slate-500 mt-0.5 mb-1.5">${L.help}</p>` : '<div class="mb-1.5"></div>'}
+          ${control}${err}
+        </div>`;
+    }
+
+    function renderHeading(f) {
+      const t = T();
+      const help = f.helpKey ? `<p class="text-xs text-slate-500 mt-0.5">${esc(t.headings[f.helpKey])}</p>` : '';
+      return `<div class="sm:col-span-2 pt-3 border-t border-slate-100"><h3 class="text-sm font-bold text-brand-800 uppercase tracking-wide">${esc(t.headings[f.key])}</h3>${help}</div>`;
+    }
+
+    function renderLicenceBlock() {
+      const t = T();
+      const L = t.fields.licenseSelect;
+      const C = t.fields.customLicenseText;
+      const showCustom = state.licenseSelect === 'custom' || state.licenseSelect === 'restricted';
+      const opts = LICENSE_CODES.map(code => `<option value="${code}" ${state.licenseSelect === code ? 'selected' : ''}>${esc(t.licenses[code])}</option>`).join('');
+      return `<div class="sm:col-span-2">
+          <div class="flex items-center gap-1.5">
+            <label for="licenseSelect" class="block text-sm font-semibold text-slate-800">${esc(L.lbl)}</label>${tooltip(L.tip, L.lbl)}
+          </div>
+          <p id="licenseSelect-help" class="text-xs text-slate-500 mt-0.5 mb-1.5">${esc(L.help)}</p>
+          <select id="licenseSelect" data-field="licenseSelect" aria-describedby="licenseSelect-help" class="${INPUT_CLS}">${opts}</select>
+          <div id="custom-license-wrapper" class="mt-3 ${showCustom ? '' : 'hidden'}">
+            <label for="customLicenseText" class="block text-xs font-semibold text-slate-700 mb-1">${esc(C.lbl)}</label>
+            <textarea id="customLicenseText" data-field="customLicenseText" rows="2" placeholder="${esc(C.ph)}" class="${INPUT_CLS}">${esc(state.customLicenseText)}</textarea>
+          </div>
+        </div>`;
+    }
+
+    function renderCitationBlock() {
+      const t = T();
+      const L = t.fields.recommendedCitation;
+      return `<div class="sm:col-span-2">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <label for="recommendedCitation" class="block text-sm font-semibold text-slate-800">${esc(L.lbl)}</label>
+            <button type="button" id="btn-auto-citation" class="text-xs font-medium text-brand-700 hover:underline cursor-pointer">${esc(t.btnAutoCitation)}</button>
+          </div>
+          <p id="recommendedCitation-help" class="text-xs text-slate-500 mt-0.5 mb-1.5">${esc(L.help)}</p>
+          <textarea id="recommendedCitation" data-field="recommendedCitation" rows="3" aria-describedby="recommendedCitation-help" placeholder="${esc(L.ph)}" class="${INPUT_CLS}">${esc(state.recommendedCitation)}</textarea>
+        </div>`;
+    }
+
+    function cardField(kind, item, idx, key, label, ph, opts = {}) {
+      const id = `${kind}-${item.id}-${key}`;
+      const extra = opts.describedBy ? `aria-describedby="${opts.describedBy}"` : '';
+      return `<div class="${opts.cls || ''}">
+          <div class="flex items-center gap-1 mb-1">
+            <label for="${id}" class="block text-xs font-semibold text-slate-700">${esc(label)}</label>${opts.tip || ''}
+          </div>
+          <input type="${opts.type || 'text'}" id="${id}" data-${kind}-field="${key}" data-index="${idx}" value="${esc(item[key])}" placeholder="${esc(ph || '')}" ${extra} class="${SMALL_INPUT_CLS} ${opts.mono ? 'font-mono' : ''}" />
+          ${opts.after || ''}
+        </div>`;
+    }
+
+    function orcidStatusHtml(author) {
+      const A = T().authors;
+      if (!author.orcid || !author.orcid.trim()) return '';
+      return isValidOrcid(author.orcid)
+        ? `<span class="text-emerald-700">${esc(A.orcidValid)}</span>`
+        : `<span class="text-amber-700">${esc(A.orcidInvalid)}</span>`;
+    }
+
+    function iconBtn(action, idx, label, svg, disabled, cls) {
+      return `<button type="button" data-action="${action}" data-index="${idx}" ${disabled ? 'disabled' : ''} aria-label="${esc(label)}" title="${esc(label)}" class="p-1.5 rounded-lg disabled:opacity-30 disabled:pointer-events-none cursor-pointer ${cls}">${svg}</button>`;
+    }
+
+    function renderAuthorsBlock() {
+      const A = T().authors;
+      const cards = state.authors.map((a, i) => {
+        const n = i + 1;
+        const orcidMsgId = `author-${a.id}-orcid-msg`;
+        return `<div class="rounded-xl border border-slate-200 bg-slate-50/70 p-4 space-y-3" role="group" aria-label="${esc(A.card)} ${n}">
+            <div class="flex items-center justify-between border-b border-slate-200/80 pb-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-brand-700">${esc(A.card)} ${n}</span>
+              <div class="flex items-center gap-1">
+                ${iconBtn('move-up', i, A.moveUp(n), '<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"/></svg>', i === 0, 'text-slate-500 hover:text-slate-800 hover:bg-slate-200/70')}
+                ${iconBtn('move-down', i, A.moveDown(n), '<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>', i === state.authors.length - 1, 'text-slate-500 hover:text-slate-800 hover:bg-slate-200/70')}
+                ${state.authors.length > 1 ? iconBtn('remove-author', i, A.remove(n), TRASH_ICON, false, 'ml-1 text-red-600 hover:bg-red-100/70') : ''}
+              </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              ${cardField('author', a, i, 'name', A.name, A.phName)}
+              ${cardField('author', a, i, 'role', A.role, A.phRole)}
+              ${cardField('author', a, i, 'orcid', A.orcid, '0000-0000-0000-0000', { mono: true, tip: tooltip(A.tipOrcid, A.orcid), describedBy: orcidMsgId, after: `<p id="${orcidMsgId}" class="text-[11px] mt-1" aria-live="polite">${orcidStatusHtml(a)}</p>` })}
+              ${cardField('author', a, i, 'email', A.email, A.phEmail, { type: 'email' })}
+              ${cardField('author', a, i, 'institution', A.inst, A.phInst)}
+              ${cardField('author', a, i, 'ror', A.ror, DEFAULT_ROR, { mono: true, tip: tooltip(A.tipRor, A.ror) })}
+              ${cardField('author', a, i, 'address', A.address, A.phAddress, { cls: 'sm:col-span-2' })}
+            </div>
+          </div>`;
+      }).join('');
+      return `<div class="sm:col-span-2 pt-2">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <div>
+              <h3 class="text-sm font-bold text-slate-900">${esc(A.heading)}</h3>
+              <p class="text-xs text-slate-500">${esc(A.help)}</p>
+            </div>
+            <button type="button" id="btn-add-author" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-brand-700 bg-brand-50 hover:bg-brand-100 border border-brand-200 rounded-lg transition cursor-pointer">${PLUS_ICON}<span>${esc(A.add)}</span></button>
+          </div>
+          <div id="authors-container" class="space-y-4">${cards}</div>
+        </div>`;
+    }
+
+    function renderFilesBlock() {
+      const F = T().files;
+      const cards = state.files.map((f, i) => {
+        const n = i + 1;
+        return `<div class="rounded-xl border border-slate-200 bg-slate-50/70 p-4 space-y-3" role="group" aria-label="${esc(F.card)} ${n}">
+            <div class="flex items-center justify-between border-b border-slate-200/80 pb-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-slate-600">${esc(F.card)} ${n}</span>
+              ${state.files.length > 1 ? iconBtn('remove-file', i, F.remove(n), TRASH_ICON, false, 'text-red-600 hover:bg-red-100/70') : ''}
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              ${cardField('file', f, i, 'filename', F.filename, F.phFilename, { cls: 'sm:col-span-2', mono: true })}
+              ${cardField('file', f, i, 'format', F.format, F.phFormat)}
+              ${cardField('file', f, i, 'description', F.description, F.phDescription, { cls: 'sm:col-span-3' })}
+              ${cardField('file', f, i, 'dimensions', F.dimensions, F.phDimensions, { cls: 'sm:col-span-2' })}
+              ${cardField('file', f, i, 'created', F.created, F.phCreated)}
+            </div>
+          </div>`;
+      }).join('');
+      return `<div class="sm:col-span-2">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <div>
+              <h3 class="text-sm font-bold text-slate-900">${esc(F.heading)}</h3>
+              <p class="text-xs text-slate-500">${esc(F.help)}</p>
+            </div>
+            <button type="button" id="btn-add-file" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-brand-700 bg-brand-50 hover:bg-brand-100 border border-brand-200 rounded-lg transition cursor-pointer">${PLUS_ICON}<span>${esc(F.add)}</span></button>
+          </div>
+          <div id="files-container" class="space-y-3">${cards}</div>
+        </div>`;
+    }
+
+    function renderVariablesBlock() {
+      const V = T().variables;
+      const fileOptions = state.files.map(f => f.filename.trim()).filter(Boolean);
+      const listId = 'variable-file-options';
+      const cards = state.variables.map((v, i) => {
+        const n = i + 1;
+        return `<div class="rounded-xl border border-slate-200 bg-slate-50/70 p-4 space-y-3" role="group" aria-label="${esc(V.card)} ${n}">
+            <div class="flex items-center justify-between border-b border-slate-200/80 pb-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-slate-600">${esc(V.card)} ${n}</span>
+              ${state.variables.length > 1 ? iconBtn('remove-variable', i, V.remove(n), TRASH_ICON, false, 'text-red-600 hover:bg-red-100/70') : ''}
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              ${cardField('var', v, i, 'file', V.file, V.phFile, { mono: true }).replace('<input ', `<input list="${listId}" `)}
+              ${cardField('var', v, i, 'name', V.name, V.phName, { mono: true })}
+              ${cardField('var', v, i, 'definition', V.definition, V.phDefinition, { cls: 'sm:col-span-2' })}
+              ${cardField('var', v, i, 'units', V.units, V.phUnits)}
+              ${cardField('var', v, i, 'values', V.values, V.phValues)}
+            </div>
+          </div>`;
+      }).join('');
+      return `<div class="sm:col-span-2">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <div>
+              <h3 class="text-sm font-bold text-slate-900">${esc(V.heading)}</h3>
+              <p class="text-xs text-slate-500">${esc(V.help)}</p>
+            </div>
+            <button type="button" id="btn-add-variable" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-brand-700 bg-brand-50 hover:bg-brand-100 border border-brand-200 rounded-lg transition cursor-pointer">${PLUS_ICON}<span>${esc(V.add)}</span></button>
+          </div>
+          <datalist id="${listId}">${fileOptions.map(o => `<option value="${esc(o)}"></option>`).join('')}</datalist>
+          <div id="variables-container" class="space-y-3">${cards}</div>
+        </div>`;
+    }
+
+    function renderReviewBlock() {
+      const t = T();
+      const l = LINKS[state.lang];
+      const chk = (id, checked, label) => `<label class="inline-flex items-start gap-2 cursor-pointer text-sm text-slate-700"><input type="checkbox" id="${id}" data-field="${id}" ${checked ? 'checked' : ''} class="mt-0.5 w-4 h-4 rounded border-slate-300 text-brand-700 focus:ring-brand-700" /><span>${esc(label)}</span></label>`;
+      return `<div class="sm:col-span-2 space-y-6">
+          <div class="bg-slate-50 rounded-xl border border-slate-200 p-4 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h3 class="text-sm font-bold text-slate-900">${esc(t.audit.heading)}</h3>
+              <span id="completeness-score" class="text-xs font-bold px-2.5 py-1 rounded-full bg-brand-100 text-brand-800"></span>
+            </div>
+            <div class="w-full bg-slate-200 rounded-full h-2 overflow-hidden" role="presentation">
+              <div id="completeness-bar" class="bg-brand-700 h-2 rounded-full transition-all duration-300" style="width:0%"></div>
+            </div>
+            <ul id="checklist-items" class="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-2 text-xs"></ul>
+            <p class="text-[11px] text-slate-500">${esc(t.audit.note)}</p>
+          </div>
+
+          <div class="bg-white rounded-xl border border-slate-200 p-4 space-y-3">
+            <h3 class="text-sm font-bold text-slate-900">${esc(t.fmt.heading)}</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="separatorStyle" class="block text-xs font-semibold text-slate-700 mb-1">${esc(t.fmt.sep)}</label>
+                <select id="separatorStyle" data-field="separatorStyle" class="${SMALL_INPUT_CLS}">
+                  <option value="equals" ${state.separatorStyle === 'equals' ? 'selected' : ''}>${esc(t.fmt.sepEquals)}</option>
+                  <option value="dashes" ${state.separatorStyle === 'dashes' ? 'selected' : ''}>${esc(t.fmt.sepDashes)}</option>
+                  <option value="hashes" ${state.separatorStyle === 'hashes' ? 'selected' : ''}>${esc(t.fmt.sepHashes)}</option>
+                </select>
+              </div>
+              <div class="flex flex-col gap-2 sm:pt-5">
+                ${chk('includeTimestamp', state.includeTimestamp, t.fmt.timestamp)}
+                ${chk('wrapLines', state.wrapLines, t.fmt.wrap)}
+                ${chk('omitEmpty', state.omitEmpty, t.fmt.omitEmpty)}
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-brand-50/70 border border-brand-200 rounded-xl p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+            <div>
+              <h3 class="text-sm font-bold text-brand-900">${esc(t.export.heading)}</h3>
+              <p class="text-xs text-brand-800 mt-0.5">${t.export.desc}</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-2.5 w-full sm:w-auto">
+              <button type="button" id="btn-copy-step" class="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2 px-4 py-2.5 text-sm font-semibold text-slate-800 bg-white hover:bg-slate-50 border border-slate-300 rounded-xl shadow-sm transition cursor-pointer">${esc(t.export.copy)}</button>
+              <button type="button" id="btn-download-step" class="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm font-semibold text-white bg-brand-700 hover:bg-brand-800 rounded-xl shadow-sm transition cursor-pointer">${esc(t.export.download)}</button>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-xl border border-slate-200 p-4 space-y-3">
+            <h3 class="text-sm font-bold text-slate-900">${esc(t.draft.heading)}</h3>
+            <p class="text-xs text-slate-600">${esc(t.draft.desc)}</p>
+            <div class="flex flex-wrap items-center gap-3">
+              <button type="button" id="btn-save-draft" class="inline-flex items-center gap-1.5 px-3 py-2 text-sm font-medium text-slate-700 bg-slate-100 hover:bg-slate-200 rounded-lg border border-slate-300 transition cursor-pointer">${esc(t.draft.save)}</button>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-xl border border-slate-200 p-4">
+            <h3 class="text-sm font-bold text-slate-900 mb-1">${esc(t.help.heading)}</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">${t.help.body(l)}</p>
+          </div>
+        </div>`;
+    }
+
+    const BLOCKS = { authors: renderAuthorsBlock, files: renderFilesBlock, variables: renderVariablesBlock, licence: renderLicenceBlock, citation: renderCitationBlock, review: renderReviewBlock };
+
+    function renderPanels() {
+      const t = T();
+      tipCounter = 0;
+      $('step-panels').innerHTML = SCHEMA.map((fields, si) => {
+        const s = t.steps[si];
+        const body = fields.map(f => f.type === 'block' ? BLOCKS[f.block]() : f.type === 'heading' ? renderHeading(f) : renderField(f)).join('');
+        return `<div id="step-panel-${si + 1}" class="step-panel ${state.currentStep === si + 1 ? '' : 'hidden'}" role="region" aria-labelledby="step-heading-${si + 1}">
+            <div class="border-b border-slate-100 pb-4 mb-6">
+              <h2 id="step-heading-${si + 1}" tabindex="-1" class="text-lg font-bold text-slate-900 focus:outline-none">${esc(s.heading)}</h2>
+              <p class="text-sm text-slate-600 mt-1">${esc(s.desc)}</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-6">${body}</div>
+          </div>`;
+      }).join('');
+    }
+
+    function renderTabs() {
+      const t = T();
+      $('step-tabs').innerHTML = t.steps.map((s, i) => {
+        const n = i + 1;
+        const active = n === state.currentStep;
+        const done = n < state.currentStep;
+        const tabCls = active ? 'bg-white border-brand-700 shadow-sm' : 'border-transparent hover:bg-white/80';
+        const badgeCls = active ? 'bg-brand-700 text-white' : done ? 'bg-emerald-600 text-white' : 'bg-slate-200 text-slate-600';
+        return `<li class="${n === TOTAL_STEPS ? 'col-span-2 sm:col-span-1' : ''}">
+            <button type="button" data-step="${n}" ${active ? 'aria-current="step"' : ''} class="step-tab w-full text-left p-2.5 rounded-xl border transition flex items-center gap-2.5 cursor-pointer ${tabCls}">
+              <span class="w-6 h-6 rounded-full text-xs font-bold flex items-center justify-center shrink-0 ${badgeCls}" aria-hidden="true">${n}</span>
+              <span class="min-w-0 block">
+                <span class="block text-xs font-semibold leading-tight ${active ? 'text-slate-900' : 'text-slate-700'}">${esc(s.title)}</span>
+                <span class="block sm:hidden text-[11px] text-slate-500 truncate mt-0.5">${esc(s.sub)}</span>
+              </span>
+            </button>
+          </li>`;
+      }).join('');
+    }
+
+    function applyStaticText() {
+      const t = T();
+      document.documentElement.lang = state.lang;
+      document.title = t.pageTitle;
+      const textMap = {
+        'ui-skip-link': t.skipLink, 'ui-form-label': t.formLabel,
+        'ui-header-title': t.headerTitle, 'ui-header-badge': t.headerBadge, 'ui-header-subtitle': t.headerSubtitle,
+        'ui-btn-open-draft': t.btnOpenDraft, 'ui-btn-reset': t.btnReset,
+        'modal-title': t.modalTitle, 'modal-body': t.modalBody, 'modal-cancel': t.modalCancel, 'modal-confirm': t.modalConfirm,
+        'ui-btn-prev': t.btnPrev, 'ui-btn-next': t.btnNext,
+        'ui-preview-live': t.previewLive, 'copy-btn-label': t.copyBtnLabel, 'ui-btn-download-preview': t.btnDownloadPreview,
+        'ui-preview-encoding': t.previewEncoding
+      };
+      Object.entries(textMap).forEach(([id, txt]) => { const el = $(id); if (el) el.textContent = txt; });
+      $('ui-wizard-nav').setAttribute('aria-label', t.wizardNav);
+      $('readme-preview-output').setAttribute('aria-label', t.previewAria);
+      $('ui-footer-privacy').textContent = t.footerPrivacy;
+      $('ui-footer-attribution').innerHTML = t.footerAttribution;
+
+      const isEn = state.lang === 'en';
+      const on = 'bg-brand-700 text-white shadow-sm';
+      const off = 'text-slate-600 hover:text-slate-900';
+      const en = $('btn-lang-en'), fr = $('btn-lang-fr');
+      en.setAttribute('aria-pressed', String(isEn));
+      fr.setAttribute('aria-pressed', String(!isEn));
+      en.className = `lang-btn px-2.5 py-1.5 text-xs font-bold rounded-md transition cursor-pointer ${isEn ? on : off}`;
+      fr.className = `lang-btn px-2.5 py-1.5 text-xs font-bold rounded-md transition cursor-pointer ${isEn ? off : on}`;
+    }
+
+    function renderAll() {
+      applyStaticText();
+      renderTabs();
+      renderPanels();
+      updateNav();
+      updatePreviewAndAudit();
+    }
+
+    function rerenderPanelsKeepFocus() {
+      renderPanels();
+      updatePreviewAndAudit();
+    }
+
+    /* =====================================================================
+       README GENERATION
+       ===================================================================== */
+    function generateReadmeText() {
+      const r = T().readme;
+      const t = T();
+      const sepChar = state.separatorStyle === 'dashes' ? '-' : state.separatorStyle === 'hashes' ? '#' : '=';
+      const WIDTH = 80;
+      const bar = sepChar.repeat(72);
+      const subBar = '-'.repeat(48);
+      const has = (v) => Boolean(v && String(v).trim());
+      const val = (v, fb = r.notSpecified) => (has(v) ? String(v).trim() : fb);
+      const indent = (text, pad) => text.split('\n').map(l => pad + l).join('\n');
+
+      const lines = [];
+      let secNo = 0;
+      let fieldNo = 0;
+      const section = (title) => {
+        secNo += 1; fieldNo = 0;
+        if (secNo > 1) lines.push(bar);
+        lines.push(`${secNo}.0 ${title}`);
+        lines.push(subBar);
+      };
+      const field = (label, value, opts = {}) => {
+        if (state.omitEmpty && !has(value) && !opts.always) return;
+        fieldNo += 1;
+        lines.push(`${secNo}.${fieldNo} ${label}:`);
+        lines.push(indent(val(value), '    '));
+        lines.push('');
+      };
+      const custom = (label, bodyLines, isEmpty) => {
+        if (state.omitEmpty && isEmpty) return;
+        fieldNo += 1;
+        lines.push(`${secNo}.${fieldNo} ${label}:`);
+        if (isEmpty) lines.push('    ' + r.notSpecified); else bodyLines.forEach(l => lines.push(l));
+        lines.push('');
+      };
+
+      lines.push(bar);
+      lines.push(`${r.headerPrefix}: ${val(state.datasetTitle, r.untitled).toUpperCase()}`);
+      if (state.includeTimestamp) lines.push(`${r.generatedDate}: ${new Date().toISOString().split('T')[0]}`);
+      lines.push(bar);
+      lines.push('');
+
+      // 1. General information
+      section(r.sec1);
+      field(r.title, state.datasetTitle, { always: true });
+      field(r.version, state.datasetVersion);
+      field(r.overview, state.briefOverview);
+      field(r.keywords, state.keywords);
+      field(r.language, state.dataLanguage);
+      const authorLines = [];
+      state.authors.forEach((a, idx) => {
+        const rows = [[r.aName, a.name], [r.aRole, a.role],
+          [r.aOrcid, isValidOrcid(a.orcid) ? 'https://orcid.org/' + normalizeOrcid(a.orcid) : a.orcid],
+          [r.aInst, a.institution], [r.aRor, a.ror], [r.aAddress, a.address], [r.aEmail, a.email]];
+        authorLines.push(`    ${r.authorLabel} ${idx + 1}:`);
+        rows.forEach(([k, v]) => {
+          if (state.omitEmpty && !has(v)) return;
+          authorLines.push(`      - ${k.padEnd(16)}${val(v)}`);
+        });
+      });
+      custom(r.authors, authorLines, state.authors.length === 0);
+      field(r.contributors, state.contributors);
+      field(r.dates, state.collectionDates);
+      field(r.geo, state.geoLocation);
+      field(r.funding, state.fundingInfo);
+      field(r.ethics, state.ethicsApproval);
+
+      // 2. Sharing & access
+      section(r.sec2);
+      let lic = t.licenses[state.licenseSelect] || state.licenseSelect;
+      if ((state.licenseSelect === 'custom' || state.licenseSelect === 'restricted') && has(state.customLicenseText)) {
+        lic += `\n${r.terms} ${state.customLicenseText.trim()}`;
+      }
+      field(r.licence, lic, { always: true });
+      field(r.sensitive, state.sensitiveData);
+      field(r.consent, state.consentReuse);
+      field(r.indigenous, state.indigenousGovernance);
+      field(r.citation, state.recommendedCitation);
+      field(r.related, state.relatedLinks);
+
+      // 3. Data & file overview
+      section(r.sec3);
+      const docFiles = state.files.filter(f => has(f.filename) || has(f.description) || has(f.format));
+      const fileLines = [];
+      (docFiles.length ? docFiles : state.files).forEach((f, idx) => {
+        const name = val(f.filename, r.unnamedFile(idx + 1));
+        const fmt = has(f.format) ? ` [${f.format.trim()}]` : '';
+        const dims = has(f.dimensions) ? ` (${f.dimensions.trim()})` : '';
+        fileLines.push(`    ${idx + 1}. ${name}${fmt}${dims}`);
+        fileLines.push(`       ${r.fileDesc} ${val(f.description)}`);
+        if (has(f.created)) fileLines.push(`       ${r.fileCreated} ${f.created.trim()}`);
+      });
+      custom(r.inventory, fileLines, docFiles.length === 0 && state.omitEmpty);
+      field(r.structure, state.folderStructure);
+      field(r.versions, state.versionHistory);
+      field(r.notIncluded, state.relatedDataNotIncluded);
+      field(r.software, state.softwareRequired);
+
+      // 4. Methodological information
+      section(r.sec4);
+      field(r.collection, state.collectionMethods);
+      field(r.processing, state.processingMethods);
+      field(r.instruments, state.instruments);
+      field(r.standards, state.standards);
+      field(r.qa, state.qaProcedures);
+      field(r.qualityCodes, state.qualityCodes);
+
+      // 5. Data-specific information
+      section(r.sec5);
+      const vars = state.variables.filter(v => has(v.name) || has(v.definition));
+      const varLines = [];
+      const groups = new Map();
+      vars.forEach(v => {
+        const key = has(v.file) ? v.file.trim() : r.varUnspecifiedFile;
+        if (!groups.has(key)) groups.set(key, []);
+        groups.get(key).push(v);
+      });
+      groups.forEach((list, file) => {
+        varLines.push(`    ${r.varFile} ${file}`);
+        list.forEach(v => {
+          varLines.push(`      - ${val(v.name)}`);
+          varLines.push(`          ${r.varDefinition} ${val(v.definition)}`);
+          if (has(v.units) || !state.omitEmpty) varLines.push(`          ${r.varUnits} ${val(v.units)}`);
+          if (has(v.values) || !state.omitEmpty) varLines.push(`          ${r.varValues} ${val(v.values)}`);
+        });
+      });
+      custom(r.variables, varLines, vars.length === 0);
+      field(r.missing, state.missingDataCodes);
+
+      lines.push(bar);
+      lines.push(r.endBanner);
+      lines.push(bar);
+
+      let out = lines.join('\n');
+      if (state.wrapLines) out = out.split('\n').flatMap(l => wrapLine(l, WIDTH)).join('\n');
+      return out;
+    }
+
+    /* =====================================================================
+       PREVIEW AND AUDIT
+       ===================================================================== */
+    function updatePreviewAndAudit() {
+      const t = T();
+      const out = generateReadmeText();
+      $('readme-preview-output').textContent = out;
+      $('preview-stats').textContent = t.previewStats(out.split('\n').length, out.length);
+
+      const has = (v) => Boolean(v && String(v).trim());
+      const statuses = [
+        has(state.datasetTitle), has(state.briefOverview), has(state.keywords),
+        state.authors.some(a => has(a.name)), state.authors.some(a => has(a.email)),
+        state.authors.some(a => isValidOrcid(a.orcid)),
+        has(state.collectionDates), has(state.geoLocation),
+        has(state.fundingInfo) || has(state.ethicsApproval), has(state.recommendedCitation),
+        state.files.some(f => has(f.filename) && has(f.description)),
+        has(state.collectionMethods), has(state.processingMethods),
+        state.variables.some(v => has(v.name) && has(v.definition)),
+        has(state.missingDataCodes), has(state.softwareRequired)
+      ];
+      const done = statuses.filter(Boolean).length;
+      const pct = Math.round((done / statuses.length) * 100);
+      const score = $('completeness-score');
+      if (score) {
+        score.textContent = t.audit.score(done, statuses.length, pct);
+        $('completeness-bar').style.width = pct + '%';
+        $('checklist-items').innerHTML = statuses.map((ok, i) => `
+          <li class="flex items-center gap-2 ${ok ? 'text-emerald-800' : 'text-slate-500'}">
+            ${ok
+              ? '<svg class="w-4 h-4 text-emerald-600 shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>'
+              : '<svg class="w-4 h-4 text-slate-300 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/></svg>'}
+            <span><span class="sr-only">${ok ? '✓ ' : '✗ '}</span>${esc(t.audit.checks[i])}</span>
+          </li>`).join('');
+      }
+    }
+
+    // Build a clean state from untrusted input (an imported draft file)
+    function sanitizeState(raw) {
+      if (!raw || typeof raw !== 'object') return null;
+      const lang = raw.lang === 'fr' ? 'fr' : 'en';
+      const s = createDefaultState(lang);
+      const str = (v) => (typeof v === 'string' ? v : '');
+      TEXT_FIELDS.forEach(id => { if (typeof raw[id] === 'string') s[id] = raw[id]; });
+      if (LICENSE_CODES.includes(raw.licenseSelect)) s.licenseSelect = raw.licenseSelect;
+      if (['equals', 'dashes', 'hashes'].includes(raw.separatorStyle)) s.separatorStyle = raw.separatorStyle;
+      ['includeTimestamp', 'wrapLines', 'omitEmpty'].forEach(k => { if (typeof raw[k] === 'boolean') s[k] = raw[k]; });
+      const list = (arr, factory, keys) => Array.isArray(arr) && arr.length
+        ? arr.filter(o => o && typeof o === 'object').map(o => { const item = factory(); keys.forEach(k => { item[k] = str(o[k]); }); return item; })
+        : null;
+      s.authors = list(raw.authors, () => createEmptyAuthor('', lang), ['name', 'role', 'institution', 'orcid', 'ror', 'address', 'email']) || s.authors;
+      s.files = list(raw.files, createEmptyFile, ['filename', 'format', 'description', 'dimensions', 'created']) || s.files;
+      s.variables = list(raw.variables, createEmptyVariable, ['file', 'name', 'definition', 'units', 'values']) || s.variables;
+      const step = Number(raw.currentStep);
+      s.currentStep = Number.isInteger(step) && step >= 1 && step <= TOTAL_STEPS ? step : 1;
+      return s;
+    }
+
+    /* =====================================================================
+       NAVIGATION
+       ===================================================================== */
+    function updateNav() {
+      const t = T();
+      $('btn-prev-step').disabled = state.currentStep === 1;
+      $('btn-next-step').classList.toggle('hidden', state.currentStep === TOTAL_STEPS);
+      $('step-indicator-text').textContent = t.stepIndicator(state.currentStep, TOTAL_STEPS);
+    }
+
+    function goToStep(n, opts = {}) {
+      const target = Math.max(1, Math.min(TOTAL_STEPS, n));
+      state.currentStep = target;
+      renderTabs();
+      showPanel();
+      updateNav();
+      if (opts.focus !== false) {
+        const h = $('step-heading-' + target);
+        if (h) h.focus({ preventScroll: true });
+        if (window.innerWidth < 1024) $('form-section').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    function showPanel() {
+      document.querySelectorAll('.step-panel').forEach((p, i) => p.classList.toggle('hidden', i + 1 !== state.currentStep));
+    }
+
+    /* =====================================================================
+       LANGUAGE
+       ===================================================================== */
+    function setLanguage(newLang) {
+      if (!I18N[newLang] || state.lang === newLang) return;
+      const prevA = I18N[state.lang].authors;
+      const nextA = I18N[newLang].authors;
+      state.authors.forEach(a => {
+        if (a.institution === INST_NAME_EN || a.institution === INST_NAME_FR) a.institution = getDefaultInstitutionName(newLang);
+        if (a.role === prevA.defaultRole1) a.role = nextA.defaultRole1;
+        if (a.role === prevA.defaultRole2) a.role = nextA.defaultRole2;
+        if (a.role === prevA.defaultRoleExtra) a.role = nextA.defaultRoleExtra;
+      });
+      state.lang = newLang;
+      renderAll();
+      showToast(I18N[newLang].toasts.langSwitched);
+    }
+
+    /* =====================================================================
+       CLIPBOARD & DOWNLOAD
+       ===================================================================== */
+    function legacyCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      let ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      document.body.removeChild(ta);
+      return ok;
+    }
+
+    async function copyReadme() {
+      const t = T();
+      const text = generateReadmeText();
+      let ok = false;
+      if (navigator.clipboard && window.isSecureContext) {
+        try { await navigator.clipboard.writeText(text); ok = true; } catch (e) { ok = false; }
+      }
+      if (!ok) ok = legacyCopy(text);
+      if (ok) {
+        const lbl = $('copy-btn-label');
+        lbl.textContent = t.copyBtnCopied;
+        setTimeout(() => { lbl.textContent = T().copyBtnLabel; }, 2200);
+        showToast(t.toasts.copied);
+      } else {
+        showToast(t.toasts.copyFailed);
+        const pre = $('readme-preview-output');
+        const range = document.createRange();
+        range.selectNodeContents(pre);
+        const sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+        pre.focus();
+      }
+    }
+
+    function downloadBlob(content, filename, type) {
+      const blob = new Blob([content], { type });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function downloadReadme() {
+      downloadBlob(generateReadmeText(), 'README.txt', 'text/plain;charset=utf-8');
+      showToast(T().toasts.downloaded);
+    }
+
+    function saveDraftFile() {
+      const payload = { schema: DRAFT_SCHEMA, version: DRAFT_SCHEMA_VERSION, savedAt: new Date().toISOString(), data: state };
+      const slug = (state.datasetTitle || 'readme').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 50) || 'readme';
+      const note = [
+        'DRAFT ONLY - NOT A README. Do not deposit or edit this file.',
+        'To continue, open the Dataset README Generator and choose "Open Draft": ' + LINKS.tool,
+        'BROUILLON SEULEMENT - PAS UN README. Ne pas déposer ni modifier ce fichier.',
+        'Pour poursuivre, ouvrez le générateur et choisissez « Ouvrir un brouillon » : ' + LINKS.tool,
+        ''
+      ].join('\n');
+      downloadBlob(note + '\n' + JSON.stringify(payload, null, 2), `${slug}-readme-DRAFT.txt`, 'text/plain;charset=utf-8');
+      showToast(T().toasts.draftSaved);
+    }
+
+    function openDraftFile(file) {
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const text = String(reader.result || '');
+          const start = text.indexOf('{');
+          const parsed = JSON.parse(start >= 0 ? text.slice(start) : text);
+          const raw = parsed && parsed.schema === DRAFT_SCHEMA ? parsed.data : null;
+          const s = sanitizeState(raw);
+          if (!s) throw new Error('invalid');
+          state = s;
+          state.currentStep = 1;
+          renderAll();
+          showToast(T().toasts.draftLoaded);
+        } catch (e) {
+          showToast(T().toasts.draftInvalid);
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    /* =====================================================================
+       CITATION DRAFT
+       ===================================================================== */
+    function draftCitation() {
+      const t = T();
+      const r = t.readme;
+      const names = state.authors.map(a => formatCitationName(a.name || '')).filter(Boolean);
+      const authorStr = names.length ? joinCitationNames(names, state.lang) : r.citeDefaultAuthor;
+      const year = (state.pubYear || '').trim() || String(new Date().getFullYear());
+      const title = (state.datasetTitle || '').trim().replace(/\.$/, '') || r.citeDefaultTitle;
+      const version = (state.datasetVersion || '').trim() ? ' ' + r.citeVersion(state.datasetVersion.trim()) : '';
+      const publisher = (state.repository || '').trim() || DEFAULT_REPOSITORY;
+      const doi = normalizeDoi(state.doi) || 'https://doi.org/10.XXXX/XXXXX';
+      const citation = `${authorStr} (${year}). ${title}${version} ${r.citeType}. ${publisher}. ${doi}`;
+      state.recommendedCitation = citation;
+      const box = $('recommendedCitation');
+      if (box) box.value = citation;
+      updatePreviewAndAudit();
+      showToast((state.doi || '').trim() ? t.toasts.citationGenerated : t.toasts.citationNoDoi);
+    }
+
+    /* =====================================================================
+       TOOLTIPS & MODAL (keyboard accessible)
+       ===================================================================== */
+    function closeAllTooltips(except) {
+      document.querySelectorAll('.tooltip-trigger').forEach(btn => {
+        if (btn === except) return;
+        btn.setAttribute('aria-expanded', 'false');
+        const pop = $(btn.getAttribute('aria-controls'));
+        if (pop) pop.classList.add('hidden');
+      });
+    }
+
+    let lastFocused = null;
+    function openModal() {
+      lastFocused = document.activeElement;
+      $('reset-modal').classList.remove('hidden');
+      $('modal-cancel').focus();
+    }
+    function closeModal() {
+      $('reset-modal').classList.add('hidden');
+      if (lastFocused && document.body.contains(lastFocused)) lastFocused.focus();
+    }
+
+    /* =====================================================================
+       EVENTS
+       ===================================================================== */
+    const form = $('readme-form');
+
+    form.addEventListener('input', (e) => {
+      const el = e.target;
+      const ds = el.dataset;
+      if (ds.authorField) {
+        const a = state.authors[Number(ds.index)];
+        if (!a) return;
+        a[ds.authorField] = el.value;
+        if (ds.authorField === 'orcid') {
+          const msg = $(`author-${a.id}-orcid-msg`);
+          if (msg) msg.innerHTML = orcidStatusHtml(a);
+        }
+        updatePreviewAndAudit();
+        return;
+      }
+      if (ds.fileField) {
+        const f = state.files[Number(ds.index)];
+        if (!f) return;
+        f[ds.fileField] = el.value;
+        if (ds.fileField === 'filename') {
+          const dl = $('variable-file-options');
+          if (dl) dl.innerHTML = state.files.map(x => x.filename.trim()).filter(Boolean).map(o => `<option value="${esc(o)}"></option>`).join('');
+        }
+        updatePreviewAndAudit();
+        return;
+      }
+      if (ds.varField) {
+        const v = state.variables[Number(ds.index)];
+        if (!v) return;
+        v[ds.varField] = el.value;
+        updatePreviewAndAudit();
+        return;
+      }
+      if (ds.field && el.type !== 'checkbox' && el.tagName !== 'SELECT') {
+        state[ds.field] = el.value;
+        updatePreviewAndAudit();
+      }
+    });
+
+    form.addEventListener('change', (e) => {
+      const el = e.target;
+      const f = el.dataset.field;
+      if (!f) return;
+      if (el.type === 'checkbox') { state[f] = el.checked; updatePreviewAndAudit(); return; }
+      if (el.tagName === 'SELECT') {
+        state[f] = el.value;
+        if (f === 'licenseSelect') {
+          $('custom-license-wrapper').classList.toggle('hidden', !(el.value === 'custom' || el.value === 'restricted'));
+        }
+        updatePreviewAndAudit();
+      }
+    });
+
+    form.addEventListener('click', (e) => {
+      const btn = e.target.closest('button');
+      if (!btn) return;
+      const t = T();
+      const idx = Number(btn.dataset.index);
+      switch (btn.id || btn.dataset.action) {
+        case 'btn-add-author':
+          state.authors.push(createEmptyAuthor(t.authors.defaultRoleExtra, state.lang));
+          rerenderPanelsKeepFocus();
+          $(`author-${state.authors[state.authors.length - 1].id}-name`).focus();
+          return;
+        case 'btn-add-file':
+          state.files.push(createEmptyFile());
+          rerenderPanelsKeepFocus();
+          $(`file-${state.files[state.files.length - 1].id}-filename`).focus();
+          return;
+        case 'btn-add-variable':
+          state.variables.push(createEmptyVariable());
+          rerenderPanelsKeepFocus();
+          $(`var-${state.variables[state.variables.length - 1].id}-file`).focus();
+          return;
+        case 'btn-auto-citation': draftCitation(); return;
+        case 'btn-copy-step': copyReadme(); return;
+        case 'btn-download-step': downloadReadme(); return;
+        case 'btn-save-draft': saveDraftFile(); return;
+        case 'remove-author':
+          if (state.authors.length > 1) { state.authors.splice(idx, 1); rerenderPanelsKeepFocus(); $('btn-add-author').focus(); }
+          return;
+        case 'remove-file':
+          if (state.files.length > 1) { state.files.splice(idx, 1); rerenderPanelsKeepFocus(); $('btn-add-file').focus(); }
+          return;
+        case 'remove-variable':
+          if (state.variables.length > 1) { state.variables.splice(idx, 1); rerenderPanelsKeepFocus(); $('btn-add-variable').focus(); }
+          return;
+        case 'move-up':
+        case 'move-down': {
+          const j = btn.dataset.action === 'move-up' ? idx - 1 : idx + 1;
+          if (j < 0 || j >= state.authors.length) return;
+          [state.authors[idx], state.authors[j]] = [state.authors[j], state.authors[idx]];
+          const action = btn.dataset.action;
+          rerenderPanelsKeepFocus();
+          const sel = document.querySelector(`button[data-action="${action}"][data-index="${j}"]:not([disabled])`) || document.querySelector(`button[data-index="${j}"][data-action^="move"]:not([disabled])`);
+          if (sel) sel.focus();
+          return;
+        }
+        default: return;
+      }
+    });
+
+    // Step tabs (rendered dynamically)
+    $('step-tabs').addEventListener('click', (e) => {
+      const tab = e.target.closest('.step-tab');
+      if (tab) goToStep(Number(tab.dataset.step));
+    });
+    $('btn-prev-step').addEventListener('click', () => goToStep(state.currentStep - 1));
+    $('btn-next-step').addEventListener('click', () => goToStep(state.currentStep + 1));
+
+    // Tooltips
+    document.addEventListener('click', (e) => {
+      const trigger = e.target.closest('.tooltip-trigger');
+      closeAllTooltips(trigger);
+      if (trigger) {
+        const pop = $(trigger.getAttribute('aria-controls'));
+        const open = pop.classList.toggle('hidden') === false;
+        trigger.setAttribute('aria-expanded', String(open));
+      }
+    });
+
+    // Global keyboard handling: Escape closes tooltips/modal; Tab is trapped in modal
+    document.addEventListener('keydown', (e) => {
+      const modalOpen = !$('reset-modal').classList.contains('hidden');
+      if (e.key === 'Escape') {
+        if (modalOpen) { closeModal(); return; }
+        const openTrigger = document.querySelector('.tooltip-trigger[aria-expanded="true"]');
+        closeAllTooltips();
+        if (openTrigger) openTrigger.focus();
+      }
+      if (e.key === 'Tab' && modalOpen) {
+        const first = $('modal-cancel'), last = $('modal-confirm');
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+        else if (![first, last].includes(document.activeElement)) { e.preventDefault(); first.focus(); }
+      }
+    });
+
+    // Header & preview controls
+    $('btn-lang-en').addEventListener('click', () => setLanguage('en'));
+    $('btn-lang-fr').addEventListener('click', () => setLanguage('fr'));
+    $('btn-copy-preview').addEventListener('click', copyReadme);
+    $('btn-download-preview').addEventListener('click', downloadReadme);
+    $('btn-open-draft').addEventListener('click', () => $('draft-file-input').click());
+    $('draft-file-input').addEventListener('change', (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (file) openDraftFile(file);
+      e.target.value = '';
+    });
+    $('btn-reset-form').addEventListener('click', openModal);
+    $('modal-cancel').addEventListener('click', closeModal);
+    $('reset-modal').addEventListener('click', (e) => { if (e.target.id === 'reset-modal') closeModal(); });
+    $('modal-confirm').addEventListener('click', () => {
+      const lang = state.lang;
+      state = createDefaultState(lang);
+      $('reset-modal').classList.add('hidden');
+      renderAll();
+      $('datasetTitle').focus();
+      showToast(T().toasts.cleared);
+    });
+
+    /* =====================================================================
+       INITIALIZE
+       ===================================================================== */
+    const prefersFr = (navigator.language || '').toLowerCase().startsWith('fr');
+    if (prefersFr) state = createDefaultState('fr');
+
+    renderAll();
+  })();
+  </script>
+</body>
+</html>
