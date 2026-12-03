@@ -49,4 +49,4 @@ Initial public release:
 - Links to the Laurentian RDM guides and the Laurentian University Dataverse in Borealis.
 
 ## License
-This adapted work is shared under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Adding a `LICENSE` file to the repository would make the licence visible in GitHub's repository summary.
+The code for this tool is released under the [MIT License](LICENSE). The material adapted from the McMaster Research Data Management (RDM) README Generator remains under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/), as credited above.
