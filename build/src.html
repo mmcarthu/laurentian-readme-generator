@@ -195,6 +195,7 @@
        ===================================================================== */
     const I18N = {
       en: {
+        fileName: 'README.txt',
         pageTitle: 'Dataset README Generator | Laurentian Research Data Management',
         skipLink: 'Skip to form',
         formLabel: 'README metadata form',
@@ -393,11 +394,12 @@
       },
 
       fr: {
-        pageTitle: 'Générateur de fichier README | Gestion des données de recherche (Université Laurentienne)',
+        fileName: 'LISEZMOI.txt',
+        pageTitle: 'Générateur de fichiers LISEZMOI | Gestion des données de recherche (Université Laurentienne)',
         skipLink: 'Passer au formulaire',
-        formLabel: 'Formulaire de métadonnées README',
+        formLabel: 'Formulaire de métadonnées LISEZMOI',
         wizardNav: 'Progression',
-        headerTitle: 'Générateur de fichier README',
+        headerTitle: 'Générateur de fichiers LISEZMOI',
         headerBadge: 'GDR Laurentienne',
         headerSubtitle: 'Créez une documentation texte normalisée pour les jeux de données de recherche de l’Université Laurentienne',
         btnOpenDraft: 'Ouvrir un brouillon',
@@ -409,11 +411,11 @@
         requiredSr: '(obligatoire)',
         optional: 'facultatif',
         steps: [
-          { title: 'Infos générales', sub: 'Titre, auteurs, dates', heading: '1. Informations générales', desc: 'Métadonnées descriptives de base qui identifient le jeu de données, ses créateurs et le contexte de la collecte.', note: 'Certains champs ne s’appliqueront pas à votre jeu de données; remplissez ceux qui s’appliquent. Les champs laissés vides sont omis du README.' },
+          { title: 'Infos générales', sub: 'Titre, auteurs, dates', heading: '1. Informations générales', desc: 'Métadonnées descriptives de base qui identifient le jeu de données, ses créateurs et le contexte de la collecte.', note: 'Certains champs ne s’appliqueront pas à votre jeu de données; remplissez ceux qui s’appliquent. Les champs laissés vides sont omis du LISEZMOI.' },
           { title: 'Partage et accès', sub: 'Licence, éthique, citation', heading: '2. Partage et accès', desc: 'Conditions de réutilisation, données sensibles et gouvernance, citation et productions associées.' },
           { title: 'Données et fichiers', sub: 'Inventaire, versions', heading: '3. Aperçu des données et des fichiers', desc: 'Chaque fichier du dépôt, l’organisation et les liens entre les fichiers, et leur évolution dans le temps.' },
           { title: 'Méthodes et variables', sub: 'Collecte, traitement, codes', heading: '4. Méthodes et variables', desc: 'La façon dont les données ont été recueillies, traitées et vérifiées, et la signification de chaque variable. Ces sections sont essentielles à la réutilisation.' },
-          { title: 'Révision et export', sub: 'Vérifier et télécharger', heading: '5. Révision et exportation de README.txt', desc: 'Vérifiez l’exhaustivité, choisissez les options de mise en forme, puis copiez ou téléchargez votre fichier README.' }
+          { title: 'Révision et export', sub: 'Vérifier et télécharger', heading: '5. Révision et exportation de LISEZMOI.txt', desc: 'Vérifiez l’exhaustivité, choisissez les options de mise en forme, puis copiez ou téléchargez votre fichier LISEZMOI.' }
         ],
         stepIndicator: (cur, total) => `Étape ${cur} sur ${total}`,
         btnPrev: 'Précédent',
@@ -529,8 +531,8 @@
         },
         export: {
           heading: 'Prêt pour le dépôt',
-          desc: 'Enregistrez ce fichier sous le nom <code class="font-mono bg-white/80 px-1.5 py-0.5 rounded border border-brand-200">README.txt</code> à la racine de votre jeu de données et téléversez-le avec vos fichiers.',
-          copy: 'Copier le texte', download: 'Télécharger README.txt'
+          desc: 'Enregistrez ce fichier sous le nom <code class="font-mono bg-white/80 px-1.5 py-0.5 rounded border border-brand-200">LISEZMOI.txt</code> à la racine de votre jeu de données et téléversez-le avec vos fichiers.',
+          copy: 'Copier le texte', download: 'Télécharger LISEZMOI.txt'
         },
         draft: {
           heading: 'Brouillons',
@@ -546,15 +548,15 @@
         copyBtnCopied: 'Copié',
         btnDownloadPreview: 'Télécharger',
         previewEncoding: 'Texte brut UTF-8',
-        previewAria: 'Aperçu de README.txt',
+        previewAria: 'Aperçu de LISEZMOI.txt',
         previewStats: (lines, chars) => `${lines} lignes • ${chars.toLocaleString('fr-CA')} car.`,
         footerPrivacy: 'Vos saisies restent sur votre appareil : rien n’est transmis à un serveur, et la page ne charge aucun script, police ou traceur tiers. Rien n’est conservé dans le navigateur : vos saisies ne durent que tant que la page est ouverte, ou dans les fichiers de brouillon que vous enregistrez.',
-        footerAttribution: `Adapté du <a class="underline hover:text-slate-700" href="${LINKS.mcmaster}" target="_blank" rel="noopener">générateur de README des services de GDR de l’Université McMaster</a> (R. Motorgeanu, D. Lawlor, R. Gaston Jothyraj, D. Evering et I. Pratt), lui-même fondé sur les <a class="underline hover:text-slate-700" href="${LINKS.cornell}" target="_blank" rel="noopener">recommandations de Cornell</a>, sous licence <a class="underline hover:text-slate-700" href="${LINKS.ccby}" target="_blank" rel="noopener">CC BY 4.0</a>. Modifications : paramètres de la Laurentienne, interface bilingue et sections supplémentaires. <a class="underline hover:text-slate-700" href="${LINKS.repo}" target="_blank" rel="noopener">Code source</a>.`,
+        footerAttribution: `Adapté du <a class="underline hover:text-slate-700" href="${LINKS.mcmaster}" target="_blank" rel="noopener">générateur de fichiers LISEZMOI des services de GDR de l’Université McMaster</a> (R. Motorgeanu, D. Lawlor, R. Gaston Jothyraj, D. Evering et I. Pratt), lui-même fondé sur les <a class="underline hover:text-slate-700" href="${LINKS.cornell}" target="_blank" rel="noopener">recommandations de Cornell</a>, sous licence <a class="underline hover:text-slate-700" href="${LINKS.ccby}" target="_blank" rel="noopener">CC BY 4.0</a>. Modifications : paramètres de la Laurentienne, interface bilingue et sections supplémentaires. <a class="underline hover:text-slate-700" href="${LINKS.repo}" target="_blank" rel="noopener">Code source</a>.`,
         toasts: {
           langSwitched: 'Langue changée en français',
-          copied: 'README.txt copié dans le presse-papiers',
+          copied: 'LISEZMOI.txt copié dans le presse-papiers',
           copyFailed: 'Copie automatique impossible. Sélectionnez le texte dans l’aperçu et copiez-le manuellement.',
-          downloaded: 'Fichier README.txt téléchargé',
+          downloaded: 'Fichier LISEZMOI.txt téléchargé',
           citationGenerated: 'Ébauche de citation créée. Vérifiez les noms et les détails avant de l’utiliser.',
           citationNoDoi: 'Ébauche de citation créée avec un DOI fictif. Remplacez-le une fois le DOI réservé.',
           cleared: 'Tous les champs ont été effacés',
@@ -563,9 +565,9 @@
           draftInvalid: 'Ce fichier n’est pas un brouillon valide de cet outil.',
         },
         readme: {
-          headerPrefix: 'FICHIER README DU JEU DE DONNÉES',
+          headerPrefix: 'FICHIER LISEZMOI DU JEU DE DONNÉES',
           untitled: '[JEU DE DONNÉES SANS TITRE]',
-          generatedDate: 'README généré le',
+          generatedDate: 'LISEZMOI généré le',
           notSpecified: '[Non précisé]',
           sec1: 'INFORMATIONS GÉNÉRALES',
           sec2: 'PARTAGE ET ACCÈS',
@@ -585,7 +587,7 @@
           authorLabel: 'Auteur', aName: 'Nom :', aRole: 'Rôle :', aInst: 'Établissement :', aOrcid: 'ORCID :', aRor: 'ID ROR :', aAddress: 'Adresse :', aEmail: 'Courriel :',
           unnamedFile: (i) => `[Fichier sans nom ${i}]`, fileDesc: 'Description :', fileCreated: 'Créé le :',
           varFile: 'Fichier :', varUnspecifiedFile: '[Fichier non précisé]', varDefinition: 'Définition :', varUnits: 'Unités :', varValues: 'Valeurs / codes :',
-          endBanner: 'FIN DU FICHIER README',
+          endBanner: 'FIN DU FICHIER LISEZMOI',
           citeDefaultAuthor: 'Auteur, A.', citeDefaultTitle: 'Titre du jeu de données', citeVersion: (v) => `(version ${v})`, citeType: '[Jeu de données]'
         }
       }
@@ -1100,6 +1102,7 @@
       $('readme-preview-output').setAttribute('aria-label', t.previewAria);
       $('ui-footer-privacy').textContent = t.footerPrivacy;
       $('ui-footer-attribution').innerHTML = t.footerAttribution;
+      $('ui-preview-title').textContent = t.fileName;
       $('ui-footer-version').textContent = `Version ${APP_VERSION}`;
 
       const isEn = state.lang === 'en';
@@ -1424,7 +1427,7 @@
     }
 
     function downloadReadme() {
-      downloadBlob(generateReadmeText(), 'README.txt', 'text/plain;charset=utf-8');
+      downloadBlob(generateReadmeText(), T().fileName, 'text/plain;charset=utf-8');
       showToast(T().toasts.downloaded);
     }
 
@@ -1434,7 +1437,7 @@
       const note = [
         'DRAFT ONLY - NOT A README. Do not deposit or edit this file.',
         'To continue, open the Dataset README Generator and choose "Open Draft": ' + LINKS.tool,
-        'BROUILLON SEULEMENT - PAS UN README. Ne pas déposer ni modifier ce fichier.',
+        'BROUILLON SEULEMENT - PAS UN LISEZMOI. Ne pas déposer ni modifier ce fichier.',
         'Pour poursuivre, ouvrez le générateur et choisissez « Ouvrir un brouillon » : ' + LINKS.tool,
         ''
       ].join('\n');
