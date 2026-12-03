@@ -147,6 +147,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 space-y-1.5 text-xs text-slate-500">
       <p id="ui-footer-privacy"></p>
       <p id="ui-footer-attribution"></p>
+      <p id="ui-footer-version"></p>
     </div>
   </footer>
 
@@ -166,7 +167,9 @@
     const DEFAULT_REPOSITORY = 'Borealis';
     const TOTAL_STEPS = 5;
 
+    const APP_VERSION = '1.1';
     const LINKS = {
+      credit: 'https://credit.niso.org/',
       tool: 'https://mmcarthu.github.io/laurentian-readme-generator/',
       en: {
         rdmGuide: 'https://biblio.laurentian.ca/guides/research-data-management-rdm',
@@ -185,7 +188,7 @@
       repo: 'https://github.com/mmcarthu/laurentian-readme-generator'
     };
 
-    const LICENSE_CODES = ['cc-by-4.0', 'cc0-1.0', 'cc-by-nc-4.0', 'ogl-canada-2.0', 'restricted', 'custom'];
+    const LICENSE_CODES = ['cc0-1.0', 'cc-by-4.0', 'cc-by-nc-4.0', 'cc-by-nc-nd-4.0', 'cc-by-nc-sa-4.0', 'cc-by-sa-4.0', 'custom'];
 
     /* =====================================================================
        BILINGUAL DICTIONARY
@@ -208,7 +211,7 @@
         requiredSr: '(required)',
         optional: 'optional',
         steps: [
-          { title: 'General Info', sub: 'Title, Authors, Dates', heading: '1. General Information', desc: 'Core descriptive metadata identifying the dataset, its creators, and the context of collection.' },
+          { title: 'General Info', sub: 'Title, Authors, Dates', heading: '1. General Information', desc: 'Core descriptive metadata identifying the dataset, its creators, and the context of collection.', note: 'Not every field will apply to your dataset; complete those that do. Fields left blank are left out of the README.' },
           { title: 'Sharing & Access', sub: 'Licence, Ethics, Citation', heading: '2. Sharing & Access Information', desc: 'Terms of reuse, sensitive-data and governance considerations, attribution, and related outputs.' },
           { title: 'Data & Files', sub: 'Inventory, Versions', heading: '3. Data & File Overview', desc: 'Every file in the deposit, how files are organized and related, and how they have changed over time.' },
           { title: 'Methods & Variables', sub: 'Collection, Processing, Codes', heading: '4. Methods & Variables', desc: 'How the data were collected, processed, and checked, and what each variable means. These sections matter most for reuse.' },
@@ -223,7 +226,7 @@
           dataLanguage: { lbl: 'Language(s) of the Data', help: 'Language of text, responses, or documentation in the files.', ph: 'e.g., English; French' },
           briefOverview: { lbl: 'Brief Overview / Abstract', help: 'Summarize the purpose, nature, and scope of the dataset in 2–3 sentences.', ph: 'e.g., This dataset contains bi-weekly surface water chemistry measurements collected across 18 boreal lake sites...' },
           keywords: { lbl: 'Keywords', help: 'Separate terms with semicolons; prefer controlled vocabularies used in your discipline.', ph: 'e.g., water quality; boreal lakes; trace metals; ecosystem recovery' },
-          contributors: { lbl: 'Other Contributors & CRediT Roles', help: 'List research assistants, technicians, analysts, and others involved in collection, processing, analysis, or submission, with their contributions.', ph: 'e.g., Jordan Lee (Data Curation, Validation); Priya Patel (Investigation)',
+          contributors: { lbl: 'Other Contributors & CRediT Roles', help: `List research assistants, technicians, analysts, and others involved in collection, processing, analysis, or submission, with their roles from the <a href="${LINKS.credit}" class="text-brand-700 underline" target="_blank" rel="noopener">Contributor Roles Taxonomy (CRediT)</a>.`, ph: 'e.g., Jordan Lee (Data Curation, Validation); Priya Patel (Investigation)',
             tip: '<strong class="block text-amber-300 mb-1">CRediT taxonomy</strong>The Contributor Roles Taxonomy defines 14 standard roles, such as <em>Data Curation</em>, <em>Investigation</em>, <em>Methodology</em>, <em>Software</em>, and <em>Validation</em>.' },
           collectionDates: { lbl: 'Date(s) of Data Collection', help: 'ISO 8601: <code class="bg-slate-100 px-1 rounded">YYYY-MM-DD</code>; for a range, <code class="bg-slate-100 px-1 rounded">YYYY-MM-DD/YYYY-MM-DD</code>', ph: 'e.g., 2023-05-01/2025-10-31' },
           geoLocation: { lbl: 'Geographic Location(s)', help: 'City, province/state, country, or coordinates', ph: 'e.g., Greater Sudbury, Ontario, Canada (46.4667° N, 80.9667° W)' },
@@ -231,7 +234,7 @@
           ethicsApproval: { lbl: 'Research Ethics Board (REB) Approval', help: 'Board name and file/protocol number (or N/A)', ph: 'e.g., Laurentian University REB, file no. [number] (or N/A)',
             tip: '<strong class="block text-amber-300 mb-1">Research ethics (REB / CÉR)</strong>Include the board name (e.g., Laurentian University Research Ethics Board) and the file or protocol number, or enter N/A if not applicable.' },
           licenseSelect: { lbl: 'Licence / Access Restrictions', help: 'Select the licence under which this dataset is distributed.',
-            tip: '<strong class="block text-amber-300 mb-1">Choosing a data licence</strong><ul class="list-disc pl-4 space-y-1"><li><strong>CC BY 4.0:</strong> reuse for any purpose with attribution.</li><li><strong>CC0 1.0:</strong> public domain dedication; attribution is a scholarly norm but not a legal requirement.</li><li><strong>Restricted access:</strong> may be appropriate when participant privacy, consent terms, contracts, or community data-governance agreements limit sharing. Restricted files can still have openly described metadata.</li></ul>' },
+            tip: '<strong class="block text-amber-300 mb-1">Choosing a data licence</strong><ul class="list-disc pl-4 space-y-1"><li><strong>CC BY 4.0:</strong> reuse for any purpose with attribution.</li><li><strong>CC0 1.0:</strong> public domain dedication; attribution is a scholarly norm but not a legal requirement.</li><li><strong>Custom:</strong> use for restricted or controlled access, which may be appropriate when participant privacy, consent terms, contracts, or community data-governance agreements limit sharing. Restricted files can still have openly described metadata.</li></ul>' },
           customLicenseText: { lbl: 'Specify Custom Licence or Access Conditions', ph: 'Describe how to request access, embargo end dates, or the custom terms...' },
           sensitiveData: { lbl: 'De-identification & Sensitive Information', help: 'Describe direct and indirect identifiers removed or altered, and any remaining disclosure risk.', ph: 'e.g., Names and postal codes removed; ages grouped into 10-year bands; open-text responses reviewed for identifying details.' },
           consentReuse: { lbl: 'Consent & Conditions of Reuse', help: 'Summarize what participants consented to regarding sharing, and any conditions on secondary use.', ph: 'e.g., Participants consented to sharing of de-identified data for non-commercial health research.' },
@@ -303,11 +306,12 @@
           dataSpecific: 'Data-Specific Information'
         },
         licenses: {
-          'cc-by-4.0': 'Creative Commons Attribution 4.0 International (CC BY 4.0)',
           'cc0-1.0': 'CC0 1.0 Universal (Public Domain Dedication)',
+          'cc-by-4.0': 'Creative Commons Attribution 4.0 International (CC BY 4.0)',
           'cc-by-nc-4.0': 'Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)',
-          'ogl-canada-2.0': 'Open Government Licence – Canada (version 2.0)',
-          'restricted': 'Restricted / controlled access (data access agreement required)',
+          'cc-by-nc-nd-4.0': 'Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)',
+          'cc-by-nc-sa-4.0': 'Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)',
+          'cc-by-sa-4.0': 'Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)',
           'custom': 'Custom licence or specific terms (described below)'
         },
         btnAutoCitation: 'Draft citation from metadata',
@@ -405,7 +409,7 @@
         requiredSr: '(obligatoire)',
         optional: 'facultatif',
         steps: [
-          { title: 'Infos générales', sub: 'Titre, auteurs, dates', heading: '1. Informations générales', desc: 'Métadonnées descriptives de base qui identifient le jeu de données, ses créateurs et le contexte de la collecte.' },
+          { title: 'Infos générales', sub: 'Titre, auteurs, dates', heading: '1. Informations générales', desc: 'Métadonnées descriptives de base qui identifient le jeu de données, ses créateurs et le contexte de la collecte.', note: 'Certains champs ne s’appliqueront pas à votre jeu de données; remplissez ceux qui s’appliquent. Les champs laissés vides sont omis du README.' },
           { title: 'Partage et accès', sub: 'Licence, éthique, citation', heading: '2. Partage et accès', desc: 'Conditions de réutilisation, données sensibles et gouvernance, citation et productions associées.' },
           { title: 'Données et fichiers', sub: 'Inventaire, versions', heading: '3. Aperçu des données et des fichiers', desc: 'Chaque fichier du dépôt, l’organisation et les liens entre les fichiers, et leur évolution dans le temps.' },
           { title: 'Méthodes et variables', sub: 'Collecte, traitement, codes', heading: '4. Méthodes et variables', desc: 'La façon dont les données ont été recueillies, traitées et vérifiées, et la signification de chaque variable. Ces sections sont essentielles à la réutilisation.' },
@@ -420,7 +424,7 @@
           dataLanguage: { lbl: 'Langue(s) des données', help: 'Langue des textes, des réponses ou de la documentation contenus dans les fichiers.', ph: 'ex. : français; anglais' },
           briefOverview: { lbl: 'Bref aperçu / Résumé', help: 'Résumez l’objectif, la nature et la portée du jeu de données en 2 ou 3 phrases.', ph: 'ex. : Ce jeu de données comprend des mesures physico-chimiques bimensuelles des eaux de surface recueillies dans 18 lacs boréaux...' },
           keywords: { lbl: 'Mots-clés', help: 'Séparez les termes par des points-virgules; privilégiez les vocabulaires contrôlés de votre discipline.', ph: 'ex. : qualité de l’eau; lacs boréaux; métaux traces; rétablissement des écosystèmes' },
-          contributors: { lbl: 'Autres contributeurs et rôles CRediT', help: 'Indiquez les assistants de recherche, techniciens, analystes et autres personnes ayant participé à la collecte, au traitement, à l’analyse ou au dépôt, avec leurs contributions.', ph: 'ex. : Jordan Lee (Curation des données, Validation); Priya Patel (Investigation)',
+          contributors: { lbl: 'Autres contributeurs et rôles CRediT', help: `Indiquez les assistants de recherche, techniciens, analystes et autres personnes ayant participé à la collecte, au traitement, à l’analyse ou au dépôt, avec leurs rôles selon la <a href="${LINKS.credit}" class="text-brand-700 underline" target="_blank" rel="noopener">taxonomie des rôles des contributeurs (CRediT)</a>.`, ph: 'ex. : Jordan Lee (Curation des données, Validation); Priya Patel (Investigation)',
             tip: '<strong class="block text-amber-300 mb-1">Taxonomie CRediT</strong>La taxonomie des rôles des contributeurs (CRediT) définit 14 rôles normalisés, comme <em>Curation des données</em>, <em>Investigation</em>, <em>Méthodologie</em>, <em>Logiciel</em> et <em>Validation</em>.' },
           collectionDates: { lbl: 'Date(s) de collecte des données', help: 'ISO 8601 : <code class="bg-slate-100 px-1 rounded">AAAA-MM-JJ</code>; pour une période, <code class="bg-slate-100 px-1 rounded">AAAA-MM-JJ/AAAA-MM-JJ</code>', ph: 'ex. : 2023-05-01/2025-10-31' },
           geoLocation: { lbl: 'Lieu(x) géographique(s)', help: 'Ville, province ou État, pays, ou coordonnées', ph: 'ex. : Grand Sudbury, Ontario, Canada (46,4667° N, 80,9667° O)' },
@@ -428,7 +432,7 @@
           ethicsApproval: { lbl: 'Approbation du Comité d’éthique de la recherche (CÉR)', help: 'Nom du comité et numéro de dossier ou de protocole (ou S.O.)', ph: 'ex. : CÉR de l’Université Laurentienne, dossier no [numéro] (ou S.O.)',
             tip: '<strong class="block text-amber-300 mb-1">Éthique de la recherche (CÉR / REB)</strong>Indiquez le nom du comité (ex. : Comité d’éthique de la recherche de l’Université Laurentienne) et le numéro de dossier ou de protocole, ou S.O. si sans objet.' },
           licenseSelect: { lbl: 'Licence / Restrictions d’accès', help: 'Sélectionnez la licence sous laquelle ce jeu de données est diffusé.',
-            tip: '<strong class="block text-amber-300 mb-1">Choisir une licence de données</strong><ul class="list-disc pl-4 space-y-1"><li><strong>CC BY 4.0 :</strong> toute réutilisation permise avec attribution.</li><li><strong>CC0 1.0 :</strong> transfert dans le domaine public; l’attribution demeure une norme savante, mais n’est pas une obligation légale.</li><li><strong>Accès restreint :</strong> peut convenir lorsque la confidentialité des participants, les modalités du consentement, des contrats ou des ententes de gouvernance communautaire limitent le partage. Les métadonnées de fichiers restreints peuvent tout de même être ouvertes.</li></ul>' },
+            tip: '<strong class="block text-amber-300 mb-1">Choisir une licence de données</strong><ul class="list-disc pl-4 space-y-1"><li><strong>CC BY 4.0 :</strong> toute réutilisation permise avec attribution.</li><li><strong>CC0 1.0 :</strong> transfert dans le domaine public; l’attribution demeure une norme savante, mais n’est pas une obligation légale.</li><li><strong>Personnalisée :</strong> à utiliser pour un accès restreint ou contrôlé, qui peut convenir lorsque la confidentialité des participants, les modalités du consentement, des contrats ou des ententes de gouvernance communautaire limitent le partage. Les métadonnées de fichiers restreints peuvent tout de même être ouvertes.</li></ul>' },
           customLicenseText: { lbl: 'Précisez la licence personnalisée ou les conditions d’accès', ph: 'Décrivez comment demander l’accès, la fin de l’embargo ou les conditions particulières...' },
           sensitiveData: { lbl: 'Dépersonnalisation et renseignements sensibles', help: 'Décrivez les identifiants directs et indirects retirés ou modifiés, ainsi que tout risque résiduel de divulgation.', ph: 'ex. : Noms et codes postaux retirés; âges regroupés par tranches de 10 ans; réponses ouvertes révisées pour retirer les détails identificatoires.' },
           consentReuse: { lbl: 'Consentement et conditions de réutilisation', help: 'Résumez ce à quoi les participants ont consenti en matière de partage, et toute condition d’utilisation secondaire.', ph: 'ex. : Les participants ont consenti au partage de données dépersonnalisées pour la recherche en santé non commerciale.' },
@@ -500,11 +504,12 @@
           dataSpecific: 'Renseignements propres aux données'
         },
         licenses: {
-          'cc-by-4.0': 'Creative Commons Attribution 4.0 International (CC BY 4.0)',
           'cc0-1.0': 'CC0 1.0 universel (transfert dans le domaine public)',
+          'cc-by-4.0': 'Creative Commons Attribution 4.0 International (CC BY 4.0)',
           'cc-by-nc-4.0': 'Creative Commons Attribution - Pas d’utilisation commerciale 4.0 International (CC BY-NC 4.0)',
-          'ogl-canada-2.0': 'Licence du gouvernement ouvert – Canada (version 2.0)',
-          'restricted': 'Accès restreint ou contrôlé (entente d’accès aux données requise)',
+          'cc-by-nc-nd-4.0': 'Creative Commons Attribution - Pas d’utilisation commerciale - Pas de modification 4.0 International (CC BY-NC-ND 4.0)',
+          'cc-by-nc-sa-4.0': 'Creative Commons Attribution - Pas d’utilisation commerciale - Partage dans les mêmes conditions 4.0 International (CC BY-NC-SA 4.0)',
+          'cc-by-sa-4.0': 'Creative Commons Attribution - Partage dans les mêmes conditions 4.0 International (CC BY-SA 4.0)',
           'custom': 'Licence personnalisée ou conditions particulières (décrites ci-dessous)'
         },
         btnAutoCitation: 'Ébaucher la citation à partir des métadonnées',
@@ -670,7 +675,7 @@
         separatorStyle: 'equals',
         includeTimestamp: true,
         wrapLines: true,
-        omitEmpty: false
+        omitEmpty: true
       });
       return s;
     }
@@ -824,7 +829,7 @@
       const t = T();
       const L = t.fields.licenseSelect;
       const C = t.fields.customLicenseText;
-      const showCustom = state.licenseSelect === 'custom' || state.licenseSelect === 'restricted';
+      const showCustom = state.licenseSelect === 'custom';
       const opts = LICENSE_CODES.map(code => `<option value="${code}" ${state.licenseSelect === code ? 'selected' : ''}>${esc(t.licenses[code])}</option>`).join('');
       return `<div class="sm:col-span-2">
           <div class="flex items-center gap-1.5">
@@ -1050,6 +1055,7 @@
             <div class="border-b border-slate-100 pb-4 mb-6">
               <h2 id="step-heading-${si + 1}" tabindex="-1" class="text-lg font-bold text-slate-900 focus:outline-none">${esc(s.heading)}</h2>
               <p class="text-sm text-slate-600 mt-1">${esc(s.desc)}</p>
+              ${s.note ? `<p class="text-sm text-brand-800 bg-brand-50 border border-brand-200 rounded-lg px-3 py-2 mt-3">${esc(s.note)}</p>` : ''}
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-6">${body}</div>
           </div>`;
@@ -1094,6 +1100,7 @@
       $('readme-preview-output').setAttribute('aria-label', t.previewAria);
       $('ui-footer-privacy').textContent = t.footerPrivacy;
       $('ui-footer-attribution').innerHTML = t.footerAttribution;
+      $('ui-footer-version').textContent = `Version ${APP_VERSION}`;
 
       const isEn = state.lang === 'en';
       const on = 'bg-brand-700 text-white shadow-sm';
@@ -1190,7 +1197,7 @@
       // 2. Sharing & access
       section(r.sec2);
       let lic = t.licenses[state.licenseSelect] || state.licenseSelect;
-      if ((state.licenseSelect === 'custom' || state.licenseSelect === 'restricted') && has(state.customLicenseText)) {
+      if ((state.licenseSelect === 'custom') && has(state.customLicenseText)) {
         lic += `\n${r.terms} ${state.customLicenseText.trim()}`;
       }
       field(r.licence, lic, { always: true });
@@ -1302,7 +1309,8 @@
       const s = createDefaultState(lang);
       const str = (v) => (typeof v === 'string' ? v : '');
       TEXT_FIELDS.forEach(id => { if (typeof raw[id] === 'string') s[id] = raw[id]; });
-      if (LICENSE_CODES.includes(raw.licenseSelect)) s.licenseSelect = raw.licenseSelect;
+      if (raw.licenseSelect === 'restricted') s.licenseSelect = 'custom';
+      else if (LICENSE_CODES.includes(raw.licenseSelect)) s.licenseSelect = raw.licenseSelect;
       if (['equals', 'dashes', 'hashes'].includes(raw.separatorStyle)) s.separatorStyle = raw.separatorStyle;
       ['includeTimestamp', 'wrapLines', 'omitEmpty'].forEach(k => { if (typeof raw[k] === 'boolean') s[k] = raw[k]; });
       const list = (arr, factory, keys) => Array.isArray(arr) && arr.length
@@ -1550,7 +1558,7 @@
       if (el.tagName === 'SELECT') {
         state[f] = el.value;
         if (f === 'licenseSelect') {
-          $('custom-license-wrapper').classList.toggle('hidden', !(el.value === 'custom' || el.value === 'restricted'));
+          $('custom-license-wrapper').classList.toggle('hidden', !(el.value === 'custom'));
         }
         updatePreviewAndAudit();
       }

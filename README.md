@@ -6,8 +6,8 @@ A bilingual (English/French), browser-based tool that helps researchers create s
 
 ## Features
 - **Guided 5-Step Workflow:**
-  1. **General Information:** title, version, abstract, keywords, language, authors, contributors (CRediT roles), collection dates, location, funding, and Research Ethics Board (REB) approval.
-  2. **Sharing & Access:** licence or access restrictions, de-identification and sensitive information, consent and conditions of reuse, Indigenous data governance (with reference to the OCAP® and CARE principles), recommended citation, repository, and Digital Object Identifier (DOI).
+  1. **General Information:** title, version, abstract, keywords, language, authors, contributors (Contributor Roles Taxonomy (CRediT) roles, with a link to the taxonomy), collection dates, location, funding, and Research Ethics Board (REB) approval.
+  2. **Sharing & Access:** licence (CC0 1.0, CC BY, CC BY-NC, CC BY-NC-ND, CC BY-NC-SA, CC BY-SA, or custom terms, including restricted access), de-identification and sensitive information, consent and conditions of reuse, Indigenous data governance (with reference to the OCAP® and CARE principles), recommended citation, repository, and Digital Object Identifier (DOI).
   3. **Data & File Overview:** file inventory, relationships between files, version history, and related data not included in the deposit.
   4. **Methods & Variables:** collection and processing methods, instruments and software, standards and calibration, quality assurance, quality codes, repeatable variable definitions (file, name, definition, units, allowed values), and missing-data codes.
   5. **Review & Export:** completeness check, output options, and export.
@@ -15,7 +15,7 @@ A bilingual (English/French), browser-based tool that helps researchers create s
 - **Bilingual Interface (`EN | FR`):** Instant switching between English and French for both the form interface and the generated `README.txt` output. The interface opens in French when the browser language is French.
 - **Citation Draft:** Builds a recommended citation from the form (e.g., `Surname, A., & Surname, B. (Year). Title (Version 1.0) [Data set]. Borealis. https://doi.org/…`), using `et` and `[Jeu de données]` in French. The draft should be checked against the repository record.
 - **ORCID Validation:** Checks the ORCID iD format and check digit, and outputs it as an `https://orcid.org/` URI.
-- **Live Preview & Instant Export:** Real-time plain-text preview with clipboard copy and `.txt` file download. Output can be wrapped at 80 characters, and empty fields can be omitted.
+- **Live Preview & Instant Export:** Real-time plain-text preview with clipboard copy and `.txt` file download. Output can be wrapped at 80 characters. Blank fields are left out by default; this can be turned off to show them as `[Not specified]`.
 - **Drafts:** Nothing is stored in the browser. Entries exist only while the page is open and are cleared when it is closed or reloaded. To continue later, save a draft file (`…-readme-DRAFT.txt`) and reopen it with Open Draft. The draft file begins with a bilingual note that it is not a README and should not be edited; drafts saved as `.json` still open.
 - **Privacy-First:** Runs 100% client-side in the user's browser; no research metadata is transmitted to or stored on an external server. The page loads no third-party scripts, fonts, or trackers.
 - **Accessibility:** Labelled form controls, keyboard-operable tooltips and dialogs (Escape to close, focus kept within the dialog), a skip link, and support for reduced-motion settings.
@@ -37,6 +37,13 @@ Edits to text or scripts can be made directly in `index.html`, but any new Tailw
 - **AI Assistance Disclosure:** The source code, bilingual interface (`EN | FR`), and Laurentian University customizations for this standalone implementation were generated with assistance from Google Gemini, and subsequently reviewed, tested, and maintained by the Laurentian University RDM librarian. Further revisions before this release were prepared with assistance from Perplexity Computer and are subject to review by the Laurentian University RDM librarian.
 
 ## Changelog
+### 1.1 (December 2026)
+- Licence options now follow the McMaster generator: CC0 1.0, CC BY, CC BY-NC, CC BY-NC-ND, CC BY-NC-SA, CC BY-SA (all 4.0), and custom terms. The Open Government Licence – Canada and the separate restricted-access option were removed; restricted access is described under custom terms, and drafts that used it reopen with custom terms selected.
+- Step 1 notes that not every field applies, and blank fields are now left out of the README by default.
+- The contributors field links to the Contributor Roles Taxonomy (CRediT).
+- The version number is shown in the page footer.
+- The code is released under the MIT License.
+
 ### 1.0 (December 2026)
 Initial public release:
 - Five-step bilingual workflow (General Information; Sharing & Access; Data & File Overview; Methods & Variables; Review & Export), drawing on the McMaster and Cornell README templates, including sensitive-data, consent, and Indigenous data governance fields.
