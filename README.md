@@ -12,7 +12,7 @@ A bilingual (English/French), browser-based tool that helps researchers create s
   4. **Methods & Variables:** collection and processing methods, instruments and software, standards and calibration, quality assurance, quality codes, repeatable variable definitions (file, name, definition, units, allowed values), and missing-data codes.
   5. **Review & Export:** completeness check, output options, and export.
 - **Laurentian University Defaults:** Pre-populates institutional metadata (`Laurentian University` / `Université Laurentienne`, ROR `https://ror.org/03rcwtr18`, and campus address) and suggests Borealis as the repository.
-- **Bilingual Interface (`EN | FR`):** Instant switching between English and French for both the form interface and the generated `README.txt` output. The interface opens in French when the browser language is French.
+- **Bilingual Interface (`EN | FR`):** Instant switching between English and French for both the form interface and the generated file (`README.txt` in English, `LISEZMOI.txt` in French). The interface opens in French when the browser language is French.
 - **Citation Draft:** Builds a recommended citation from the form (e.g., `Surname, A., & Surname, B. (Year). Title (Version 1.0) [Data set]. Borealis. https://doi.org/…`), using `et` and `[Jeu de données]` in French. The draft should be checked against the repository record.
 - **ORCID Validation:** Checks the ORCID iD format and check digit, and outputs it as an `https://orcid.org/` URI.
 - **Live Preview & Instant Export:** Real-time plain-text preview with clipboard copy and `.txt` file download. Output can be wrapped at 80 characters. Blank fields are left out by default; this can be turned off to show them as `[Not specified]`.
@@ -41,6 +41,7 @@ Edits to text or scripts can be made directly in `index.html`, but any new Tailw
 - Licence options now follow the McMaster generator: CC0 1.0, CC BY, CC BY-NC, CC BY-NC-ND, CC BY-NC-SA, CC BY-SA (all 4.0), and custom terms. The Open Government Licence – Canada and the separate restricted-access option were removed; restricted access is described under custom terms, and drafts that used it reopen with custom terms selected.
 - Step 1 notes that not every field applies, and blank fields are now left out of the README by default.
 - The contributors field links to the Contributor Roles Taxonomy (CRediT).
+- The French interface and output use « LISEZMOI » instead of « README », and the French download is named `LISEZMOI.txt`.
 - The version number is shown in the page footer.
 - The code is released under the MIT License.
 
