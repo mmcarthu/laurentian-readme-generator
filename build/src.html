@@ -97,15 +97,15 @@
         <form id="readme-form" class="p-5 sm:p-7 space-y-6" novalidate>
           <div id="step-panels"></div>
 
-          <div class="pt-5 border-t border-slate-200 flex items-center justify-between gap-3">
-            <button type="button" id="btn-prev-step" class="inline-flex items-center gap-1.5 px-4 py-2.5 text-sm font-medium text-slate-700 bg-white hover:bg-slate-50 disabled:opacity-40 disabled:pointer-events-none border border-slate-300 rounded-xl transition cursor-pointer">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" /></svg>
+          <div class="pt-5 border-t border-slate-200 flex items-center justify-between gap-2 sm:gap-3">
+            <button type="button" id="btn-prev-step" class="shrink-0 whitespace-nowrap inline-flex items-center gap-1 sm:gap-1.5 px-3 sm:px-4 py-2.5 text-sm font-medium text-slate-700 bg-white hover:bg-slate-50 disabled:opacity-40 disabled:pointer-events-none border border-slate-300 rounded-xl transition cursor-pointer">
+              <svg class="hidden sm:block w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" /></svg>
               <span id="ui-btn-prev">Previous</span>
             </button>
-            <span id="step-indicator-text" class="text-xs font-medium text-slate-500" aria-live="polite"></span>
-            <button type="button" id="btn-next-step" class="inline-flex items-center gap-1.5 px-5 py-2.5 text-sm font-semibold text-white bg-brand-700 hover:bg-brand-800 rounded-xl shadow-sm transition cursor-pointer">
+            <span id="step-indicator-text" class="sr-only sm:not-sr-only text-center text-xs font-medium text-slate-500" aria-live="polite"></span>
+            <button type="button" id="btn-next-step" class="shrink-0 whitespace-nowrap inline-flex items-center gap-1 sm:gap-1.5 px-3 sm:px-5 py-2.5 text-sm font-semibold text-white bg-brand-700 hover:bg-brand-800 rounded-xl shadow-sm transition cursor-pointer">
               <span id="ui-btn-next">Next Step</span>
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" /></svg>
+              <svg class="hidden sm:block w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" /></svg>
             </button>
           </div>
         </form>
@@ -145,9 +145,11 @@
 
   <footer class="border-t border-slate-200 bg-white mt-auto">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 space-y-1.5 text-xs text-slate-500">
-      <p id="ui-footer-privacy"></p>
-      <p id="ui-footer-attribution"></p>
-      <p id="ui-footer-version"></p>
+      <div class="space-y-1">
+        <p id="ui-footer-ref-mcmaster" class="pl-8 -indent-8"></p>
+        <p id="ui-footer-ref-cornell" class="pl-8 -indent-8"></p>
+      </div>
+      <p class="text-center pt-1"><a id="ui-footer-source" class="underline hover:text-slate-700" href="https://github.com/mmcarthu/laurentian-readme-generator" target="_blank" rel="noopener"></a> · <span id="ui-footer-version"></span></p>
     </div>
   </footer>
 
@@ -167,7 +169,7 @@
     const DEFAULT_REPOSITORY = 'Borealis';
     const TOTAL_STEPS = 5;
 
-    const APP_VERSION = '1.1';
+    const APP_VERSION = '1.2';
     const LINKS = {
       credit: 'https://credit.niso.org/',
       tool: 'https://mmcarthu.github.io/laurentian-readme-generator/',
@@ -229,7 +231,7 @@
           keywords: { lbl: 'Keywords', help: 'Separate terms with semicolons; prefer controlled vocabularies used in your discipline.', ph: 'e.g., water quality; boreal lakes; trace metals; ecosystem recovery' },
           contributors: { lbl: 'Other Contributors & CRediT Roles', help: `List research assistants, technicians, analysts, and others involved in collection, processing, analysis, or submission, with their roles from the <a href="${LINKS.credit}" class="text-brand-700 underline" target="_blank" rel="noopener">Contributor Roles Taxonomy (CRediT)</a>.`, ph: 'e.g., Jordan Lee (Data Curation, Validation); Priya Patel (Investigation)',
             tip: '<strong class="block text-amber-300 mb-1">CRediT taxonomy</strong>The Contributor Roles Taxonomy defines 14 standard roles, such as <em>Data Curation</em>, <em>Investigation</em>, <em>Methodology</em>, <em>Software</em>, and <em>Validation</em>.' },
-          collectionDates: { lbl: 'Date(s) of Data Collection', help: 'ISO 8601: <code class="bg-slate-100 px-1 rounded">YYYY-MM-DD</code>; for a range, <code class="bg-slate-100 px-1 rounded">YYYY-MM-DD/YYYY-MM-DD</code>', ph: 'e.g., 2023-05-01/2025-10-31' },
+          collectionDates: { lbl: 'Date(s) of Data Collection', help: 'ISO 8601: <code class="bg-slate-100 text-slate-700 px-1 rounded">YYYY-MM-DD</code>; for a range, <code class="bg-slate-100 text-slate-700 px-1 rounded">YYYY-MM-DD/YYYY-MM-DD</code>', ph: 'e.g., 2023-05-01/2025-10-31' },
           geoLocation: { lbl: 'Geographic Location(s)', help: 'City, province/state, country, or coordinates', ph: 'e.g., Greater Sudbury, Ontario, Canada (46.4667° N, 80.9667° W)' },
           fundingInfo: { lbl: 'Funding / Grant Information', help: 'Funder name(s) and award numbers', ph: 'e.g., NSERC Discovery Grant [award number]' },
           ethicsApproval: { lbl: 'Research Ethics Board (REB) Approval', help: 'Board name and file/protocol number (or N/A)', ph: 'e.g., Laurentian University REB, file no. [number] (or N/A)',
@@ -351,8 +353,9 @@
         previewEncoding: 'UTF-8 Plain Text',
         previewAria: 'README.txt preview',
         previewStats: (lines, chars) => `${lines} lines • ${chars.toLocaleString('en-CA')} chars`,
-        footerPrivacy: 'Everything you enter stays on your device: nothing is sent to a server, and the page loads no third-party scripts, fonts, or trackers. Nothing is stored in the browser: entries last only while this page is open, or in draft files you save.',
-        footerAttribution: `Adapted from the <a class="underline hover:text-slate-700" href="${LINKS.mcmaster}" target="_blank" rel="noopener">McMaster University RDM Services README Generator</a> (R. Motorgeanu, D. Lawlor, R. Gaston Jothyraj, D. Evering, and I. Pratt), itself based on <a class="underline hover:text-slate-700" href="${LINKS.cornell}" target="_blank" rel="noopener">Cornell’s README guidance</a>, under <a class="underline hover:text-slate-700" href="${LINKS.ccby}" target="_blank" rel="noopener">CC BY 4.0</a>. Changes: Laurentian defaults, bilingual interface, and additional sections. <a class="underline hover:text-slate-700" href="${LINKS.repo}" target="_blank" rel="noopener">Source code</a>.`,
+        footerRefMcmaster: `Motorgeanu, R., Lawlor, D., Gaston Jothyraj, R., Evering, D., &amp; Pratt, I. (n.d.). <em>README generator</em> [Computer software]. McMaster University. <a class="underline hover:text-slate-700" target="_blank" rel="noopener" href="${LINKS.mcmaster}">${LINKS.mcmaster}</a> (adapted under <a class="underline hover:text-slate-700" target="_blank" rel="noopener" href="${LINKS.ccby}">CC BY 4.0</a>)`,
+        footerRefCornell: `Cornell Data Services. (n.d.). <em>Writing READMEs for research data</em>. Cornell University. Retrieved December 4, 2026, from <a class="underline hover:text-slate-700" target="_blank" rel="noopener" href="${LINKS.cornell}">${LINKS.cornell}</a>`,
+        footerSource: 'Source code',
         toasts: {
           langSwitched: 'Language switched to English',
           copied: 'README.txt copied to clipboard',
@@ -428,7 +431,7 @@
           keywords: { lbl: 'Mots-clés', help: 'Séparez les termes par des points-virgules; privilégiez les vocabulaires contrôlés de votre discipline.', ph: 'ex. : qualité de l’eau; lacs boréaux; métaux traces; rétablissement des écosystèmes' },
           contributors: { lbl: 'Autres contributeurs et rôles CRediT', help: `Indiquez les assistants de recherche, techniciens, analystes et autres personnes ayant participé à la collecte, au traitement, à l’analyse ou au dépôt, avec leurs rôles selon la <a href="${LINKS.credit}" class="text-brand-700 underline" target="_blank" rel="noopener">taxonomie des rôles des contributeurs (CRediT)</a>.`, ph: 'ex. : Jordan Lee (Curation des données, Validation); Priya Patel (Investigation)',
             tip: '<strong class="block text-amber-300 mb-1">Taxonomie CRediT</strong>La taxonomie des rôles des contributeurs (CRediT) définit 14 rôles normalisés, comme <em>Curation des données</em>, <em>Investigation</em>, <em>Méthodologie</em>, <em>Logiciel</em> et <em>Validation</em>.' },
-          collectionDates: { lbl: 'Date(s) de collecte des données', help: 'ISO 8601 : <code class="bg-slate-100 px-1 rounded">AAAA-MM-JJ</code>; pour une période, <code class="bg-slate-100 px-1 rounded">AAAA-MM-JJ/AAAA-MM-JJ</code>', ph: 'ex. : 2023-05-01/2025-10-31' },
+          collectionDates: { lbl: 'Date(s) de collecte des données', help: 'ISO 8601 : <code class="bg-slate-100 text-slate-700 px-1 rounded">AAAA-MM-JJ</code>; pour une période, <code class="bg-slate-100 text-slate-700 px-1 rounded">AAAA-MM-JJ/AAAA-MM-JJ</code>', ph: 'ex. : 2023-05-01/2025-10-31' },
           geoLocation: { lbl: 'Lieu(x) géographique(s)', help: 'Ville, province ou État, pays, ou coordonnées', ph: 'ex. : Grand Sudbury, Ontario, Canada (46,4667° N, 80,9667° O)' },
           fundingInfo: { lbl: 'Financement / Subventions', help: 'Nom(s) des organismes subventionnaires et numéros de subvention', ph: 'ex. : Subvention à la découverte du CRSNG [numéro]' },
           ethicsApproval: { lbl: 'Approbation du Comité d’éthique de la recherche (CÉR)', help: 'Nom du comité et numéro de dossier ou de protocole (ou S.O.)', ph: 'ex. : CÉR de l’Université Laurentienne, dossier no [numéro] (ou S.O.)',
@@ -550,8 +553,9 @@
         previewEncoding: 'Texte brut UTF-8',
         previewAria: 'Aperçu de LISEZMOI.txt',
         previewStats: (lines, chars) => `${lines} lignes • ${chars.toLocaleString('fr-CA')} car.`,
-        footerPrivacy: 'Vos saisies restent sur votre appareil : rien n’est transmis à un serveur, et la page ne charge aucun script, police ou traceur tiers. Rien n’est conservé dans le navigateur : vos saisies ne durent que tant que la page est ouverte, ou dans les fichiers de brouillon que vous enregistrez.',
-        footerAttribution: `Adapté du <a class="underline hover:text-slate-700" href="${LINKS.mcmaster}" target="_blank" rel="noopener">générateur de fichiers LISEZMOI des services de GDR de l’Université McMaster</a> (R. Motorgeanu, D. Lawlor, R. Gaston Jothyraj, D. Evering et I. Pratt), lui-même fondé sur les <a class="underline hover:text-slate-700" href="${LINKS.cornell}" target="_blank" rel="noopener">recommandations de Cornell</a>, sous licence <a class="underline hover:text-slate-700" href="${LINKS.ccby}" target="_blank" rel="noopener">CC BY 4.0</a>. Modifications : paramètres de la Laurentienne, interface bilingue et sections supplémentaires. <a class="underline hover:text-slate-700" href="${LINKS.repo}" target="_blank" rel="noopener">Code source</a>.`,
+        footerRefMcmaster: `Motorgeanu, R., Lawlor, D., Gaston Jothyraj, R., Evering, D. et Pratt, I. (s.d.). <em>README generator</em> [Logiciel]. Université McMaster. <a class="underline hover:text-slate-700" target="_blank" rel="noopener" href="${LINKS.mcmaster}">${LINKS.mcmaster}</a> (adapté sous licence <a class="underline hover:text-slate-700" target="_blank" rel="noopener" href="${LINKS.ccby}">CC BY 4.0</a>)`,
+        footerRefCornell: `Cornell Data Services. (s.d.). <em>Writing READMEs for research data</em>. Université Cornell. Consulté le 4 décembre 2026 à l’adresse <a class="underline hover:text-slate-700" target="_blank" rel="noopener" href="${LINKS.cornell}">${LINKS.cornell}</a>`,
+        footerSource: 'Code source',
         toasts: {
           langSwitched: 'Langue changée en français',
           copied: 'LISEZMOI.txt copié dans le presse-papiers',
@@ -1100,8 +1104,9 @@
       Object.entries(textMap).forEach(([id, txt]) => { const el = $(id); if (el) el.textContent = txt; });
       $('ui-wizard-nav').setAttribute('aria-label', t.wizardNav);
       $('readme-preview-output').setAttribute('aria-label', t.previewAria);
-      $('ui-footer-privacy').textContent = t.footerPrivacy;
-      $('ui-footer-attribution').innerHTML = t.footerAttribution;
+      $('ui-footer-ref-mcmaster').innerHTML = t.footerRefMcmaster;
+      $('ui-footer-ref-cornell').innerHTML = t.footerRefCornell;
+      $('ui-footer-source').textContent = t.footerSource;
       $('ui-preview-title').textContent = t.fileName;
       $('ui-footer-version').textContent = `Version ${APP_VERSION}`;
 
