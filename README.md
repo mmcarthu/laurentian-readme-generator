@@ -37,12 +37,16 @@ Edits to text or scripts can be made directly in `index.html`, but any new Tailw
 - **AI Assistance Disclosure:** The source code, bilingual interface (`EN | FR`), and Laurentian University customizations for this standalone implementation were generated with assistance from Google Gemini, and subsequently reviewed, tested, and maintained by the Laurentian University RDM librarian. Further revisions before this release were prepared with assistance from Perplexity Computer and are subject to review by the Laurentian University RDM librarian.
 
 ## Changelog
+### 1.2 (December 2026)
+- Accessibility: the date-format examples under "Date(s) of Data Collection" now meet the WCAG 2.0 AA contrast minimum of 4.5:1.
+- The Previous and Next buttons no longer run past the screen edge on narrow phones (320 pixels wide) in French. On screens narrower than 640 pixels, the buttons' arrows and the "Step 1 of 5" text are hidden; screen readers still announce the step.
+
 ### 1.1 (December 2026)
 - Licence options now follow the McMaster generator: CC0 1.0, CC BY, CC BY-NC, CC BY-NC-ND, CC BY-NC-SA, CC BY-SA (all 4.0), and custom terms. The Open Government Licence – Canada and the separate restricted-access option were removed; restricted access is described under custom terms, and drafts that used it reopen with custom terms selected.
 - Step 1 notes that not every field applies, and blank fields are now left out of the README by default.
 - The contributors field links to the Contributor Roles Taxonomy (CRediT).
 - The French interface and output use « LISEZMOI » instead of « README », and the French download is named `LISEZMOI.txt`.
-- The version number is shown in the page footer.
+- The page footer now gives APA references for the McMaster generator and the Cornell guide, followed by a centred link to the source code and the version number.
 - The code is released under the MIT License.
 
 ### 1.0 (December 2026)
